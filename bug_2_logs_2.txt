@@ -1,0 +1,2219 @@
+ {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 0,
+        "tid": 0,
+        "applicationId": "",
+        "processName": "",
+        "tag": "",
+        "timestamp": {
+          "seconds": 0,
+          "nanos": 0
+        }
+      },
+      "message": "--------- beginning of crash"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 14048,
+        "tid": 14048,
+        "applicationId": "usap64",
+        "processName": "usap64",
+        "tag": "QarthLog",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 96000000
+        }
+      },
+      "message": "[PatchStore] create disable file for com.yandex.yamb uid is 10202"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 14048,
+        "tid": 14048,
+        "applicationId": "usap64",
+        "processName": "usap64",
+        "tag": "AndroidRuntime",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 101000000
+        }
+      },
+      "message": "FATAL EXCEPTION: main\nProcess: com.yandex.yamb, PID: 14048\njava.lang.StringIndexOutOfBoundsException: length\u003d1019; index\u003d1025\n\tat java.lang.String.getChars(String.java:788)\n\tat android.text.SpannableStringInternal.getChars(SpannableStringInternal.java:178)\n\tat android.text.TextUtils.getChars(TextUtils.java:154)\n\tat android.text.Layout$Ellipsizer.getChars(Layout.java:2489)\n\tat android.text.TextUtils.getChars(TextUtils.java:154)\n\tat android.text.TextLine.set(TextLine.java:212)\n\tat android.text.Layout.getLineExtent(Layout.java:1436)\n\tat android.text.Layout.getLineMax(Layout.java:1389)\n\tat android.text.Layout.getLineRight(Layout.java:1379)\n\tat android.widget.Editor.drawHardwareAcceleratedInner(Editor.java:2159)\n\tat android.widget.Editor.drawHardwareAccelerated(Editor.java:2092)\n\tat android.widget.Editor.onDraw(Editor.java:2032)\n\tat android.widget.TextView.onDraw(TextView.java:8162)\n\tat android.view.View.draw(View.java:21999)\n\tat android.view.View.updateDisplayListIfDirty(View.java:20859)\n\tat android.view.ViewGroup.recreateChildDisplayList(ViewGroup.java:4621)\n\tat android.view.ViewGroup.dispatchGetDisplayList(ViewGroup.java:4594)\n\tat android.view.View.updateDisplayListIfDirty(View.java:20817)\n\tat android.view.ViewGroup.recreateChildDisplayList(ViewGroup.java:4621)\n\tat android.view.ViewGroup.dispatchGetDisplayList(ViewGroup.java:4594)\n\tat android.view.View.updateDisplayListIfDirty(View.java:20817)\n\tat android.view.ViewGroup.recreateChildDisplayList(ViewGroup.java:4621)\n\tat android.view.ViewGroup.dispatchGetDisplayList(ViewGroup.java:4594)\n\tat android.view.View.updateDisplayListIfDirty(View.java:20817)\n\tat android.view.ViewGroup.recreateChildDisplayList(ViewGroup.java:4621)\n\tat android.view.ViewGroup.dispatchGetDisplayList(ViewGroup.java:4594)\n\tat android.view.View.updateDisplayListIfDirty(View.java:20817)\n\tat android.view.ViewGroup.recreateChildDisplayList(ViewGroup.java:4621)\n\tat android.view.ViewGroup.dispatchGetDisplayList(ViewGroup.java:4594)\n\tat android.view.View.updateDisplayListIfDirty(View.java:20817)\n\tat android.view.ViewGroup.recreateChildDisplayList(ViewGroup.java:4621)\n\tat android.view.ViewGroup.dispatchGetDisplayList(ViewGroup.java:4594)\n\tat android.view.View.updateDisplayListIfDirty(View.java:20817)\n\tat android.view.ViewGroup.recreateChildDisplayList(ViewGroup.java:4621)\n\tat android.view.ViewGroup.dispatchGetDisplayList(ViewGroup.java:4594)\n\tat android.view.View.updateDisplayListIfDirty(View.java:20817)\n\tat android.view.ViewGroup.recreateChildDisplayList(ViewGroup.java:4621)\n\tat android.view.ViewGroup.dispatchGetDisplayList(ViewGroup.java:4594)\n\tat android.view.View.updateDisplayListIfDirty(View.java:20817)\n\tat android.view.ViewGroup.recreateChildDisplayList(ViewGroup.java:4621)\n\tat android.view.ViewGroup.dispatchGetDisplayList(ViewGroup.java:4594)\n\tat android.view.View.updateDisplayListIfDirty(View.java:20817)\n\tat android.view.ViewGroup.recreateChildDisplayList(ViewGroup.java:4621)\n\tat android.view.ViewGroup.dispatchGetDisplayList(ViewGroup.java:4594)\n\tat android.view.View.updateDisplayListIfDirty(View.java:20817)\n\tat android.view.ViewGroup.recreateChildDisplayList(ViewGroup.java:4621)\n\tat android.view.ViewGroup.dispatchGetDisplayList(ViewGroup.java:4594)\n\tat android.view.View.updateDisplayListIfDirty(View.java:20817)\n\tat android.view.ThreadedRenderer.updateViewTreeDisplayList(ThreadedRenderer.java:583)\n\tat android.view.ThreadedRenderer.updateRootDisplayList(ThreadedRenderer.java:589)\n\tat android.view.ThreadedRenderer.draw(ThreadedRenderer.java:667)\n\tat android.view.ViewRootImpl.draw(ViewRootImpl.java:4339)\n\tat android.view.ViewRootImpl.performDraw(ViewRootImpl.java:4147)\n\tat android.view.ViewRootImpl.performTraversals(ViewRootImpl.java:3407)\n\tat android.view.ViewRootImpl.doTraversal(ViewRootImpl.java:2188)\n\tat android.view.ViewRootImpl$TraversalRunnable.run(ViewRootImpl.java:8918)\n\tat android.view.Choreographer$CallbackRecord.run(Choreographer.java:1280)\n\tat android.view.Choreographer.doCallbacks(Choreographer.java:1019)"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 14048,
+        "tid": 14048,
+        "applicationId": "usap64",
+        "processName": "usap64",
+        "tag": "AndroidRuntime",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 101000000
+        }
+      },
+      "message": "\tat android.view.Choreographer.doFrame(Choreographer.java:911)\n\tat android.view.Choreographer$FrameDisplayEventReceiver.run(Choreographer.java:1248)\n\tat android.os.Handler.handleCallback(Handler.java:900)\n\tat android.os.Handler.dispatchMessage(Handler.java:103)\n\tat android.os.Looper.loop(Looper.java:219)\n\tat android.app.ActivityThread.main(ActivityThread.java:8676)\n\tat java.lang.reflect.Method.invoke(Native Method)\n\tat com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:513)\n\tat com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1109)"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 14763,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "DropBoxManagerService",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 105000000
+        }
+      },
+      "message": "add tag\u003ddata_app_crash isTagEnabled\u003dtrue flags\u003d0x2"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 1764,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiPermissionsUtil",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 105000000
+        }
+      },
+      "message": "getUidPermission is DENIED and permissionType android.permission.ACCESS_FINE_LOCATIONuid 10202"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 1764,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiService",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 106000000
+        }
+      },
+      "message": "enforceCanAccessScanResults: hiding ssid and bssidUID 10202 has no location permission"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 2282,
+        "tid": 2282,
+        "applicationId": "com.android.phone",
+        "processName": "com.android.phone",
+        "tag": "Telephony-accessory",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 107000000
+        }
+      },
+      "message": "[HwPhoneAccessoryService]:Failed to get instance of HwPhoneAccessoryService, not init yet."
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 2282,
+        "tid": 2282,
+        "applicationId": "com.android.phone",
+        "processName": "com.android.phone",
+        "tag": "Telephony-accessory",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 107000000
+        }
+      },
+      "message": "[HwPhoneAccessoryService]:Failed to get instance of HwPhoneAccessoryService, not init yet."
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 23446,
+        "tid": 12467,
+        "applicationId": "com.gbox.android",
+        "processName": "com.gbox.android:server",
+        "tag": "HMSSDK_SystemUtils",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 108000000
+        }
+      },
+      "message": "is Emui :27"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 1764,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiService",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 109000000
+        }
+      },
+      "message": "enforceCanAccessScanResults: hiding ssid and bssidUID 10202 has no location permission"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 2282,
+        "tid": 2282,
+        "applicationId": "com.android.phone",
+        "processName": "com.android.phone",
+        "tag": "Telephony-accessory",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 109000000
+        }
+      },
+      "message": "[HwPhoneAccessoryService]:Failed to get instance of HwPhoneAccessoryService, not init yet."
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1603,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "MQoS",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 110000000
+        }
+      },
+      "message": "onSignal: mSubId\u003d0,currDataSubID\u003d0"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 2282,
+        "tid": 4152,
+        "applicationId": "com.android.phone",
+        "processName": "com.android.phone",
+        "tag": "Telephony-accessory",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 110000000
+        }
+      },
+      "message": "[HwPhoneAccessoryService]:Failed to get instance of HwPhoneAccessoryService, not init yet."
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 2282,
+        "tid": 3522,
+        "applicationId": "com.android.phone",
+        "processName": "com.android.phone",
+        "tag": "Telephony-accessory",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 110000000
+        }
+      },
+      "message": "[HwPhoneAccessoryService]:Failed to get instance of HwPhoneAccessoryService, not init yet."
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 2282,
+        "tid": 2760,
+        "applicationId": "com.android.phone",
+        "processName": "com.android.phone",
+        "tag": "Telephony-accessory",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 110000000
+        }
+      },
+      "message": "[HwPhoneAccessoryService]:Failed to get instance of HwPhoneAccessoryService, not init yet."
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 2282,
+        "tid": 2766,
+        "applicationId": "com.android.phone",
+        "processName": "com.android.phone",
+        "tag": "Telephony-accessory",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 110000000
+        }
+      },
+      "message": "[HwPhoneAccessoryService]:Failed to get instance of HwPhoneAccessoryService, not init yet."
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 2282,
+        "tid": 3185,
+        "applicationId": "com.android.phone",
+        "processName": "com.android.phone",
+        "tag": "Telephony-accessory",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 111000000
+        }
+      },
+      "message": "[HwPhoneAccessoryService]:Failed to get instance of HwPhoneAccessoryService, not init yet."
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 2282,
+        "tid": 2282,
+        "applicationId": "com.android.phone",
+        "processName": "com.android.phone",
+        "tag": "Telephony-accessory",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 111000000
+        }
+      },
+      "message": "[HwPhoneAccessoryService]:Failed to get instance of HwPhoneAccessoryService, not init yet."
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 1764,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiPermissionsUtil",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 109000000
+        }
+      },
+      "message": "getUidPermission is DENIED and permissionType android.permission.ACCESS_FINE_LOCATIONuid 10202"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 2282,
+        "tid": 2282,
+        "applicationId": "com.android.phone",
+        "processName": "com.android.phone",
+        "tag": "Mapcon  : TelephonyTracker",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 111000000
+        }
+      },
+      "message": "[onSignalStrengthsChanged]phoneId\u003d0, level\u003d4"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 2174,
+        "tid": 2174,
+        "applicationId": "com.huawei.systemserver",
+        "processName": "com.huawei.systemserver",
+        "tag": "TelephonyUtil",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 111000000
+        }
+      },
+      "message": "onSignalStrengthsChanged"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 2174,
+        "tid": 2174,
+        "applicationId": "com.huawei.systemserver",
+        "processName": "com.huawei.systemserver",
+        "tag": "TelephonyUtil",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 111000000
+        }
+      },
+      "message": "handleSignalStrengthsChanged slotId:0"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 2282,
+        "tid": 3522,
+        "applicationId": "com.android.phone",
+        "processName": "com.android.phone",
+        "tag": "Telephony-accessory",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 111000000
+        }
+      },
+      "message": "[HwPhoneAccessoryService]:Failed to get instance of HwPhoneAccessoryService, not init yet."
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 2282,
+        "tid": 3620,
+        "applicationId": "com.android.phone",
+        "processName": "com.android.phone",
+        "tag": "Telephony-accessory",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 112000000
+        }
+      },
+      "message": "[HwPhoneAccessoryService]:Failed to get instance of HwPhoneAccessoryService, not init yet."
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 2282,
+        "tid": 4152,
+        "applicationId": "com.android.phone",
+        "processName": "com.android.phone",
+        "tag": "Telephony-accessory",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 112000000
+        }
+      },
+      "message": "[HwPhoneAccessoryService]:Failed to get instance of HwPhoneAccessoryService, not init yet."
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 2282,
+        "tid": 2282,
+        "applicationId": "com.android.phone",
+        "processName": "com.android.phone",
+        "tag": "Telephony-accessory",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 112000000
+        }
+      },
+      "message": "[HwPhoneAccessoryService]:Failed to get instance of HwPhoneAccessoryService, not init yet."
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 2282,
+        "tid": 3727,
+        "applicationId": "com.android.phone",
+        "processName": "com.android.phone",
+        "tag": "Mapcon  : VoiceManager-0-PrepareState",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 112000000
+        }
+      },
+      "message": "[a]MsgIdEnum\u003dMAPCON_MESSAGE_TM_CMD_SIGNAL_STRENGTH_CHANED_IND"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2282,
+        "tid": 3727,
+        "applicationId": "com.android.phone",
+        "processName": "com.android.phone",
+        "tag": "chatty",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 112000000
+        }
+      },
+      "message": "uid\u003d1001(radio) VoiceManager-0 identical 1 line"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 2282,
+        "tid": 3727,
+        "applicationId": "com.android.phone",
+        "processName": "com.android.phone",
+        "tag": "Mapcon  : VoiceManager-0-PrepareState",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 112000000
+        }
+      },
+      "message": "[a]MsgIdEnum\u003dMAPCON_MESSAGE_TM_CMD_SIGNAL_STRENGTH_CHANED_IND"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 2282,
+        "tid": 3727,
+        "applicationId": "com.android.phone",
+        "processName": "com.android.phone",
+        "tag": "Mapcon  : VoiceManager-0-DefaultState",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 112000000
+        }
+      },
+      "message": "[a]MsgIdEnum\u003dMAPCON_MESSAGE_TM_CMD_SIGNAL_STRENGTH_CHANED_IND"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 2282,
+        "tid": 3620,
+        "applicationId": "com.android.phone",
+        "processName": "com.android.phone",
+        "tag": "Telephony-accessory",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 112000000
+        }
+      },
+      "message": "[HwPhoneAccessoryService]:Failed to get instance of HwPhoneAccessoryService, not init yet."
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1603,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "MQoS",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 112000000
+        }
+      },
+      "message": "received cell-signal:5"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 2282,
+        "tid": 3727,
+        "applicationId": "com.android.phone",
+        "processName": "com.android.phone",
+        "tag": "Mapcon  : VoiceManager-0-DefaultState",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 112000000
+        }
+      },
+      "message": "[a]MsgIdEnum\u003dMAPCON_MESSAGE_TM_CMD_SIGNAL_STRENGTH_CHANED_IND"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 1764,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiPermissionsUtil",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 114000000
+        }
+      },
+      "message": "getUidPermission is DENIED and permissionType android.permission.ACCESS_FINE_LOCATIONuid 10202"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 1764,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiService",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 114000000
+        }
+      },
+      "message": "enforceCanAccessScanResults: hiding ssid and bssidUID 10202 has no location permission"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 14048,
+        "tid": 14662,
+        "applicationId": "usap64",
+        "processName": "usap64",
+        "tag": "DatasyncRepository",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 114000000
+        }
+      },
+      "message": "Observability datasync snapshot is empty"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 2282,
+        "tid": 3620,
+        "applicationId": "com.android.phone",
+        "processName": "com.android.phone",
+        "tag": "Telephony-accessory",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 115000000
+        }
+      },
+      "message": "[HwPhoneAccessoryService]:Failed to get instance of HwPhoneAccessoryService, not init yet."
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 11112,
+        "tid": 11117,
+        "applicationId": "bms_behavior",
+        "processName": "bms_behavior",
+        "tag": "bms_behavior",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 115000000
+        }
+      },
+      "message": "monitor interval count 27"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 11905,
+        "tid": 11905,
+        "applicationId": "com.google.android.gms",
+        "processName": "com.google.android.gms",
+        "tag": "UsageReportingService",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 115000000
+        }
+      },
+      "message": "onBind: Intent { act\u003dcom.google.android.gms.usagereporting.service.START pkg\u003dcom.google.android.gms }"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 2282,
+        "tid": 3620,
+        "applicationId": "com.android.phone",
+        "processName": "com.android.phone",
+        "tag": "Telephony-accessory",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 116000000
+        }
+      },
+      "message": "[HwPhoneAccessoryService]:Failed to get instance of HwPhoneAccessoryService, not init yet."
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1603,
+        "tid": 1694,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "ActivityManager",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 121000000
+        }
+      },
+      "message": "setPrivilegeType r: ServiceRecord{26f3bc5 u0 com.gbox.android/com.vlite.sdk.proxy.ComponentProxyStubs$Service02}, interfaceDescriptor : com.vlite.sdk.server.IBinderProxyService, shouldSetPrivType: false"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 11905,
+        "tid": 12087,
+        "applicationId": "com.google.android.gms",
+        "processName": "com.google.android.gms",
+        "tag": "GmsServiceBroker",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 123000000
+        }
+      },
+      "message": "onTransact [unknown]: 1079135572, android.os.Parcel@146cca9, 16"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 2282,
+        "tid": 3620,
+        "applicationId": "com.android.phone",
+        "processName": "com.android.phone",
+        "tag": "Telephony-accessory",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 124000000
+        }
+      },
+      "message": "[HwPhoneAccessoryService]:Failed to get instance of HwPhoneAccessoryService, not init yet."
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 5359,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiPermissionsUtil",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 126000000
+        }
+      },
+      "message": "getUidPermission is DENIED and permissionType android.permission.ACCESS_FINE_LOCATIONuid 10202"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 2282,
+        "tid": 3620,
+        "applicationId": "com.android.phone",
+        "processName": "com.android.phone",
+        "tag": "Telephony-accessory",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 125000000
+        }
+      },
+      "message": "[HwPhoneAccessoryService]:Failed to get instance of HwPhoneAccessoryService, not init yet."
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 5359,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiService",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 126000000
+        }
+      },
+      "message": "enforceCanAccessScanResults: hiding ssid and bssidUID 10202 has no location permission"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 5359,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiService",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 130000000
+        }
+      },
+      "message": "enforceCanAccessScanResults: hiding ssid and bssidUID 10202 has no location permission"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 14762,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "QarthDisFileCreator",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 135000000
+        }
+      },
+      "message": "pattern not match"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 5359,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiService",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 135000000
+        }
+      },
+      "message": "enforceCanAccessScanResults: hiding ssid and bssidUID 10202 has no location permission"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 5359,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "chatty",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 129000000
+        }
+      },
+      "message": "uid\u003d1000(system) Binder:1603_1A identical 1 line"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 5359,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiPermissionsUtil",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 135000000
+        }
+      },
+      "message": "getUidPermission is DENIED and permissionType android.permission.ACCESS_FINE_LOCATIONuid 10202"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 5311,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiPermissionsUtil",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 137000000
+        }
+      },
+      "message": "getUidPermission is DENIED and permissionType android.permission.ACCESS_FINE_LOCATIONuid 10202"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 5311,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiService",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 137000000
+        }
+      },
+      "message": "enforceCanAccessScanResults: hiding ssid and bssidUID 10202 has no location permission"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 5311,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "chatty",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 144000000
+        }
+      },
+      "message": "uid\u003d1000(system) Binder:1603_16 identical 2 lines"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 5311,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiService",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 145000000
+        }
+      },
+      "message": "enforceCanAccessScanResults: hiding ssid and bssidUID 10202 has no location permission"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 594,
+        "tid": 1385,
+        "applicationId": "netd",
+        "processName": "netd",
+        "tag": "/system/bin/netd",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 157000000
+        }
+      },
+      "message": "A binder object at 0x6f3e21a1c0 is being transacted on, however, this object is in the same process as its proxy. Transacting with this binder is expensive compared to just calling the corresponding functionality in the same process."
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 594,
+        "tid": 1385,
+        "applicationId": "netd",
+        "processName": "netd",
+        "tag": "PreDnsController",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 157000000
+        }
+      },
+      "message": "CanPreDnsQuery,persist.sys.predns is false!"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 5311,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "chatty",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 143000000
+        }
+      },
+      "message": "uid\u003d1000(system) Binder:1603_16 identical 2 lines"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 5311,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiPermissionsUtil",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 145000000
+        }
+      },
+      "message": "getUidPermission is DENIED and permissionType android.permission.ACCESS_FINE_LOCATIONuid 10202"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 1764,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiPermissionsUtil",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 158000000
+        }
+      },
+      "message": "getUidPermission is DENIED and permissionType android.permission.ACCESS_FINE_LOCATIONuid 10202"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 1764,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiService",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 158000000
+        }
+      },
+      "message": "enforceCanAccessScanResults: hiding ssid and bssidUID 10202 has no location permission"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1603,
+        "tid": 1603,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "HwConnectivityManagerImpl",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 162000000
+        }
+      },
+      "message": "getNetworkPolicyFlag flagStr null"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 1764,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiService",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 163000000
+        }
+      },
+      "message": "enforceCanAccessScanResults: hiding ssid and bssidUID 10202 has no location permission"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 1764,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiPermissionsUtil",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 163000000
+        }
+      },
+      "message": "getUidPermission is DENIED and permissionType android.permission.ACCESS_FINE_LOCATIONuid 10202"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 5359,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiPermissionsUtil",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 165000000
+        }
+      },
+      "message": "getUidPermission is DENIED and permissionType android.permission.ACCESS_FINE_LOCATIONuid 10202"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 5359,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiService",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 165000000
+        }
+      },
+      "message": "enforceCanAccessScanResults: hiding ssid and bssidUID 10202 has no location permission"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 1764,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiPermissionsUtil",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 169000000
+        }
+      },
+      "message": "getUidPermission is DENIED and permissionType android.permission.ACCESS_FINE_LOCATIONuid 10202"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 1764,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiService",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 169000000
+        }
+      },
+      "message": "enforceCanAccessScanResults: hiding ssid and bssidUID 10202 has no location permission"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 5359,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiPermissionsUtil",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 170000000
+        }
+      },
+      "message": "getUidPermission is DENIED and permissionType android.permission.ACCESS_FINE_LOCATIONuid 10202"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 5359,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiService",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 170000000
+        }
+      },
+      "message": "enforceCanAccessScanResults: hiding ssid and bssidUID 10202 has no location permission"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 5359,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiPermissionsUtil",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 173000000
+        }
+      },
+      "message": "getUidPermission is DENIED and permissionType android.permission.ACCESS_FINE_LOCATIONuid 10202"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 5311,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiPermissionsUtil",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 176000000
+        }
+      },
+      "message": "getUidPermission is DENIED and permissionType android.permission.ACCESS_FINE_LOCATIONuid 10202"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 5359,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiService",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 174000000
+        }
+      },
+      "message": "enforceCanAccessScanResults: hiding ssid and bssidUID 10202 has no location permission"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 5311,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiService",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 176000000
+        }
+      },
+      "message": "enforceCanAccessScanResults: hiding ssid and bssidUID 10202 has no location permission"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 5359,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiPermissionsUtil",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 178000000
+        }
+      },
+      "message": "getUidPermission is DENIED and permissionType android.permission.ACCESS_FINE_LOCATIONuid 10202"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 5359,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiService",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 178000000
+        }
+      },
+      "message": "enforceCanAccessScanResults: hiding ssid and bssidUID 10202 has no location permission"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 2509,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiPermissionsUtil",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 183000000
+        }
+      },
+      "message": "getUidPermission is DENIED and permissionType android.permission.ACCESS_FINE_LOCATIONuid 10202"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 2509,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiService",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 184000000
+        }
+      },
+      "message": "enforceCanAccessScanResults: hiding ssid and bssidUID 10202 has no location permission"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 5311,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiPermissionsUtil",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 186000000
+        }
+      },
+      "message": "getUidPermission is DENIED and permissionType android.permission.ACCESS_FINE_LOCATIONuid 10202"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 5311,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiService",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 186000000
+        }
+      },
+      "message": "enforceCanAccessScanResults: hiding ssid and bssidUID 10202 has no location permission"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 5311,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "chatty",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 191000000
+        }
+      },
+      "message": "uid\u003d1000(system) Binder:1603_16 identical 2 lines"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 5311,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiPermissionsUtil",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 196000000
+        }
+      },
+      "message": "getUidPermission is DENIED and permissionType android.permission.ACCESS_FINE_LOCATIONuid 10202"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 2509,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiPermissionsUtil",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 198000000
+        }
+      },
+      "message": "getUidPermission is DENIED and permissionType android.permission.ACCESS_FINE_LOCATIONuid 10202"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 5311,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "chatty",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 191000000
+        }
+      },
+      "message": "uid\u003d1000(system) Binder:1603_16 identical 2 lines"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 5311,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiService",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 196000000
+        }
+      },
+      "message": "enforceCanAccessScanResults: hiding ssid and bssidUID 10202 has no location permission"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 2509,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiService",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 199000000
+        }
+      },
+      "message": "enforceCanAccessScanResults: hiding ssid and bssidUID 10202 has no location permission"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 1764,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiPermissionsUtil",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 200000000
+        }
+      },
+      "message": "getUidPermission is DENIED and permissionType android.permission.ACCESS_FINE_LOCATIONuid 10202"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 1764,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiService",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 200000000
+        }
+      },
+      "message": "enforceCanAccessScanResults: hiding ssid and bssidUID 10202 has no location permission"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 2509,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiPermissionsUtil",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 202000000
+        }
+      },
+      "message": "getUidPermission is DENIED and permissionType android.permission.ACCESS_FINE_LOCATIONuid 10202"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 2509,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiService",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 202000000
+        }
+      },
+      "message": "enforceCanAccessScanResults: hiding ssid and bssidUID 10202 has no location permission"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 11905,
+        "tid": 12087,
+        "applicationId": "com.google.android.gms",
+        "processName": "com.google.android.gms",
+        "tag": "UsageReportingService",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 206000000
+        }
+      },
+      "message": "bound by: GetServiceRequest[USAGE_REPORTING, packageName\u003d\"com.android.vending\", gmsVersion\u003d241004000, scopes\u003d[], extras\u003dBundle[{}], defaultFeatures\u003d[], apiFeatures\u003d[Feature[usage_and_diagnostics_listener,1], Feature[usage_and_diagnostics_consents,1], Feature[usage_and_diagnostics_settings_access,1], Feature[el_capitan,1]], supportsConnectionInfo\u003dtrue]"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 2509,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiService",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 207000000
+        }
+      },
+      "message": "enforceCanAccessScanResults: hiding ssid and bssidUID 10202 has no location permission"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 2509,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiService",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 214000000
+        }
+      },
+      "message": "enforceCanAccessScanResults: hiding ssid and bssidUID 10202 has no location permission"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 594,
+        "tid": 1390,
+        "applicationId": "netd",
+        "processName": "netd",
+        "tag": "",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 216000000
+        }
+      },
+      "message": "ApiCount[0, 0, 0, 22, 0, 0, 0, 3, 0, 0, 128, 158, 0, 41, 32, 0, 43, 0, 879, 6204]"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1013,
+        "tid": 1282,
+        "applicationId": "hiview",
+        "processName": "hiview",
+        "tag": "Parcel",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 216000000
+        }
+      },
+      "message": "Reading a NULL string not supported here."
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 2509,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "chatty",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 206000000
+        }
+      },
+      "message": "uid\u003d1000(system) Binder:1603_F identical 1 line"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 2509,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiPermissionsUtil",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 214000000
+        }
+      },
+      "message": "getUidPermission is DENIED and permissionType android.permission.ACCESS_FINE_LOCATIONuid 10202"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 5359,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiPermissionsUtil",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 217000000
+        }
+      },
+      "message": "getUidPermission is DENIED and permissionType android.permission.ACCESS_FINE_LOCATIONuid 10202"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 5359,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiService",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 217000000
+        }
+      },
+      "message": "enforceCanAccessScanResults: hiding ssid and bssidUID 10202 has no location permission"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 23446,
+        "tid": 31788,
+        "applicationId": "com.gbox.android",
+        "processName": "com.gbox.android:server",
+        "tag": "HMSSDK_SystemUtils",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 220000000
+        }
+      },
+      "message": "is Emui :27"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 23446,
+        "tid": 31788,
+        "applicationId": "com.gbox.android",
+        "processName": "com.gbox.android:server",
+        "tag": "GBoxMarketEnvChecker",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 221000000
+        }
+      },
+      "message": "   isHostEnvSupport isEmui\u003dtrue , isEMUISupported \u003d true , microGSupport\u003dtrue"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 23446,
+        "tid": 31788,
+        "applicationId": "com.gbox.android",
+        "processName": "com.gbox.android:server",
+        "tag": "HMSSDK_SystemUtils",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 221000000
+        }
+      },
+      "message": "is Emui :27"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 5359,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiService",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 225000000
+        }
+      },
+      "message": "enforceCanAccessScanResults: hiding ssid and bssidUID 10202 has no location permission"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 5359,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiPermissionsUtil",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 225000000
+        }
+      },
+      "message": "getUidPermission is DENIED and permissionType android.permission.ACCESS_FINE_LOCATIONuid 10202"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 1764,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiPermissionsUtil",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 228000000
+        }
+      },
+      "message": "getUidPermission is DENIED and permissionType android.permission.ACCESS_FINE_LOCATIONuid 10202"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 1764,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiService",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 229000000
+        }
+      },
+      "message": "enforceCanAccessScanResults: hiding ssid and bssidUID 10202 has no location permission"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 5359,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiPermissionsUtil",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 231000000
+        }
+      },
+      "message": "getUidPermission is DENIED and permissionType android.permission.ACCESS_FINE_LOCATIONuid 10202"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 5359,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiService",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 231000000
+        }
+      },
+      "message": "enforceCanAccessScanResults: hiding ssid and bssidUID 10202 has no location permission"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 5311,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiPermissionsUtil",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 234000000
+        }
+      },
+      "message": "getUidPermission is DENIED and permissionType android.permission.ACCESS_FINE_LOCATIONuid 10202"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 5311,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiService",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 234000000
+        }
+      },
+      "message": "enforceCanAccessScanResults: hiding ssid and bssidUID 10202 has no location permission"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 5311,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiService",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 236000000
+        }
+      },
+      "message": "enforceCanAccessScanResults: hiding ssid and bssidUID 10202 has no location permission"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 11905,
+        "tid": 12087,
+        "applicationId": "com.google.android.gms",
+        "processName": "com.google.android.gms",
+        "tag": "UsageReportingService",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 236000000
+        }
+      },
+      "message": "Unknown method 8 in com.google.android.gms.usagereporting.internal.IUsageReportingService, skipping"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 23446,
+        "tid": 31788,
+        "applicationId": "com.gbox.android",
+        "processName": "com.gbox.android:server",
+        "tag": "HMSSDK_SystemUtils",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 239000000
+        }
+      },
+      "message": "is Emui :27"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 23446,
+        "tid": 31788,
+        "applicationId": "com.gbox.android",
+        "processName": "com.gbox.android:server",
+        "tag": "GBoxMarketEnvChecker",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 239000000
+        }
+      },
+      "message": "   isHostEnvSupport isEmui\u003dtrue , isEMUISupported \u003d true , microGSupport\u003dtrue"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 1013,
+        "tid": 1013,
+        "applicationId": "hiview",
+        "processName": "hiview",
+        "tag": "uploadthread",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 253000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:70054): avc: denied { read } for pid\u003d1013 name\u003d\"bootstrap\" dev\u003d\"dm-6\" ino\u003d16862575 scontext\u003du:r:logserver:s0 tcontext\u003du:object_r:system_bootstrap_lib_file:s0 tclass\u003ddir permissive\u003d0"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 5311,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiService",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 240000000
+        }
+      },
+      "message": "enforceCanAccessScanResults: hiding ssid and bssidUID 10202 has no location permission"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 23446,
+        "tid": 31788,
+        "applicationId": "com.gbox.android",
+        "processName": "com.gbox.android:server",
+        "tag": "HMSSDK_SystemUtils",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 241000000
+        }
+      },
+      "message": "is Emui :27"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 5311,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "chatty",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 236000000
+        }
+      },
+      "message": "uid\u003d1000(system) Binder:1603_16 identical 1 line"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 5311,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiPermissionsUtil",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 239000000
+        }
+      },
+      "message": "getUidPermission is DENIED and permissionType android.permission.ACCESS_FINE_LOCATIONuid 10202"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 1764,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiPermissionsUtil",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 242000000
+        }
+      },
+      "message": "getUidPermission is DENIED and permissionType android.permission.ACCESS_FINE_LOCATIONuid 10202"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 1764,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiService",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 242000000
+        }
+      },
+      "message": "enforceCanAccessScanResults: hiding ssid and bssidUID 10202 has no location permission"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 5311,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiPermissionsUtil",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 244000000
+        }
+      },
+      "message": "getUidPermission is DENIED and permissionType android.permission.ACCESS_FINE_LOCATIONuid 10202"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 5311,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiService",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 244000000
+        }
+      },
+      "message": "enforceCanAccessScanResults: hiding ssid and bssidUID 10202 has no location permission"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 5359,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiPermissionsUtil",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 246000000
+        }
+      },
+      "message": "getUidPermission is DENIED and permissionType android.permission.ACCESS_FINE_LOCATIONuid 10202"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 5359,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiService",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 247000000
+        }
+      },
+      "message": "enforceCanAccessScanResults: hiding ssid and bssidUID 10202 has no location permission"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 1764,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiPermissionsUtil",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 250000000
+        }
+      },
+      "message": "getUidPermission is DENIED and permissionType android.permission.ACCESS_FINE_LOCATIONuid 10202"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 1764,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiService",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 250000000
+        }
+      },
+      "message": "enforceCanAccessScanResults: hiding ssid and bssidUID 10202 has no location permission"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 5359,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiPermissionsUtil",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 252000000
+        }
+      },
+      "message": "getUidPermission is DENIED and permissionType android.permission.ACCESS_FINE_LOCATIONuid 10202"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 5359,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiService",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 252000000
+        }
+      },
+      "message": "enforceCanAccessScanResults: hiding ssid and bssidUID 10202 has no location permission"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 1764,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiPermissionsUtil",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 256000000
+        }
+      },
+      "message": "getUidPermission is DENIED and permissionType android.permission.ACCESS_FINE_LOCATIONuid 10202"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 1764,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiService",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 256000000
+        }
+      },
+      "message": "enforceCanAccessScanResults: hiding ssid and bssidUID 10202 has no location permission"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 5359,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiPermissionsUtil",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 258000000
+        }
+      },
+      "message": "getUidPermission is DENIED and permissionType android.permission.ACCESS_FINE_LOCATIONuid 10202"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 5359,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiService",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 258000000
+        }
+      },
+      "message": "enforceCanAccessScanResults: hiding ssid and bssidUID 10202 has no location permission"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 1764,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiPermissionsUtil",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 260000000
+        }
+      },
+      "message": "getUidPermission is DENIED and permissionType android.permission.ACCESS_FINE_LOCATIONuid 10202"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 1764,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiService",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 260000000
+        }
+      },
+      "message": "enforceCanAccessScanResults: hiding ssid and bssidUID 10202 has no location permission"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 5311,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiPermissionsUtil",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 261000000
+        }
+      },
+      "message": "getUidPermission is DENIED and permissionType android.permission.ACCESS_FINE_LOCATIONuid 10202"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 5311,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiService",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 262000000
+        }
+      },
+      "message": "enforceCanAccessScanResults: hiding ssid and bssidUID 10202 has no location permission"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 5311,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "chatty",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 268000000
+        }
+      },
+      "message": "uid\u003d1000(system) Binder:1603_16 identical 3 lines"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 5311,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiPermissionsUtil",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 272000000
+        }
+      },
+      "message": "getUidPermission is DENIED and permissionType android.permission.ACCESS_FINE_LOCATIONuid 10202"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 5359,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiPermissionsUtil",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 275000000
+        }
+      },
+      "message": "getUidPermission is DENIED and permissionType android.permission.ACCESS_FINE_LOCATIONuid 10202"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 5311,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "chatty",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 268000000
+        }
+      },
+      "message": "uid\u003d1000(system) Binder:1603_16 identical 3 lines"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 5311,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiService",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 272000000
+        }
+      },
+      "message": "enforceCanAccessScanResults: hiding ssid and bssidUID 10202 has no location permission"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 5359,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiService",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 275000000
+        }
+      },
+      "message": "enforceCanAccessScanResults: hiding ssid and bssidUID 10202 has no location permission"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 5359,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiPermissionsUtil",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 277000000
+        }
+      },
+      "message": "getUidPermission is DENIED and permissionType android.permission.ACCESS_FINE_LOCATIONuid 10202"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 5311,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiPermissionsUtil",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 280000000
+        }
+      },
+      "message": "getUidPermission is DENIED and permissionType android.permission.ACCESS_FINE_LOCATIONuid 10202"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 5359,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiService",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 278000000
+        }
+      },
+      "message": "enforceCanAccessScanResults: hiding ssid and bssidUID 10202 has no location permission"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 5311,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiService",
+        "timestamp": {
+          "seconds": 1795769785,
+          "nanos": 280000000
+        }
+      },
+      "message": "enforceCanAccessScanResults: hiding ssid and bssidUID 10202 has no location permission"
