@@ -1,0 +1,5250 @@
+ {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 0,
+        "tid": 0,
+        "applicationId": "",
+        "processName": "",
+        "tag": "",
+        "timestamp": {
+          "seconds": 0,
+          "nanos": 0
+        }
+      },
+      "message": "--------- beginning of crash"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 22924,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "DropBoxManagerService",
+        "timestamp": {
+          "seconds": 1795699511,
+          "nanos": 771000000
+        }
+      },
+      "message": "add tag\u003ddata_app_crash isTagEnabled\u003dtrue flags\u003d0x2"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 21606,
+        "tid": 21606,
+        "applicationId": "usap64",
+        "processName": "usap64",
+        "tag": "AndroidRuntime",
+        "timestamp": {
+          "seconds": 1795699511,
+          "nanos": 771000000
+        }
+      },
+      "message": "FATAL EXCEPTION: main\nProcess: com.yandex.yamb, PID: 21606\njava.lang.StringIndexOutOfBoundsException: length\u003d1019; index\u003d1025\n\tat java.lang.String.getChars(String.java:788)\n\tat android.text.SpannableStringInternal.getChars(SpannableStringInternal.java:178)\n\tat android.text.TextUtils.getChars(TextUtils.java:154)\n\tat android.text.Layout$Ellipsizer.getChars(Layout.java:2489)\n\tat android.text.TextUtils.getChars(TextUtils.java:154)\n\tat android.text.TextLine.set(TextLine.java:212)\n\tat android.text.Layout.getLineExtent(Layout.java:1436)\n\tat android.text.Layout.getLineMax(Layout.java:1389)\n\tat android.text.Layout.getLineRight(Layout.java:1379)\n\tat android.widget.Editor.drawHardwareAcceleratedInner(Editor.java:2159)\n\tat android.widget.Editor.drawHardwareAccelerated(Editor.java:2092)\n\tat android.widget.Editor.onDraw(Editor.java:2032)\n\tat android.widget.TextView.onDraw(TextView.java:8162)\n\tat android.view.View.draw(View.java:21999)\n\tat android.view.View.updateDisplayListIfDirty(View.java:20859)\n\tat android.view.View.draw(View.java:21726)\n\tat android.view.ViewGroup.drawChild(ViewGroup.java:4639)\n\tat android.view.ViewGroup.dispatchDraw(ViewGroup.java:4386)\n\tat androidx.constraintlayout.widget.ConstraintLayout.dispatchDraw(SourceFile:29)\n\tat android.view.View.draw(View.java:22002)\n\tat android.view.View.updateDisplayListIfDirty(View.java:20859)\n\tat android.view.View.draw(View.java:21726)\n\tat android.view.ViewGroup.drawChild(ViewGroup.java:4639)\n\tat android.view.ViewGroup.dispatchDraw(ViewGroup.java:4386)\n\tat androidx.constraintlayout.widget.ConstraintLayout.dispatchDraw(SourceFile:29)\n\tat android.view.View.updateDisplayListIfDirty(View.java:20850)\n\tat android.view.View.draw(View.java:21726)\n\tat android.view.ViewGroup.drawChild(ViewGroup.java:4639)\n\tat android.view.ViewGroup.dispatchDraw(ViewGroup.java:4386)\n\tat android.view.View.updateDisplayListIfDirty(View.java:20850)\n\tat android.view.View.draw(View.java:21726)\n\tat android.view.ViewGroup.drawChild(ViewGroup.java:4639)\n\tat u68.drawChild(SourceFile:41)\n\tat android.view.ViewGroup.dispatchDraw(ViewGroup.java:4386)\n\tat u68.dispatchDraw(SourceFile:45)\n\tat android.view.View.updateDisplayListIfDirty(View.java:20850)\n\tat android.view.View.draw(View.java:21726)\n\tat android.view.ViewGroup.drawChild(ViewGroup.java:4639)\n\tat android.view.ViewGroup.dispatchDraw(ViewGroup.java:4386)\n\tat android.view.View.updateDisplayListIfDirty(View.java:20850)\n\tat android.view.View.draw(View.java:21726)\n\tat android.view.ViewGroup.drawChild(ViewGroup.java:4639)\n\tat androidx.coordinatorlayout.widget.CoordinatorLayout.drawChild(SourceFile:14)\n\tat android.view.ViewGroup.dispatchDraw(ViewGroup.java:4386)\n\tat android.view.View.draw(View.java:22002)\n\tat android.view.View.updateDisplayListIfDirty(View.java:20859)\n\tat android.view.View.draw(View.java:21726)\n\tat android.view.ViewGroup.drawChild(ViewGroup.java:4639)\n\tat android.view.ViewGroup.dispatchDraw(ViewGroup.java:4386)\n\tat android.view.View.updateDisplayListIfDirty(View.java:20850)\n\tat android.view.View.draw(View.java:21726)\n\tat android.view.ViewGroup.drawChild(ViewGroup.java:4639)\n\tat android.view.ViewGroup.dispatchDraw(ViewGroup.java:4386)\n\tat android.view.View.updateDisplayListIfDirty(View.java:20850)\n\tat android.view.View.draw(View.java:21726)\n\tat android.view.ViewGroup.drawChild(ViewGroup.java:4639)\n\tat android.view.ViewGroup.dispatchDraw(ViewGroup.java:4386)\n\tat android.view.View.updateDisplayListIfDirty(View.java:20850)\n\tat android.view.View.draw(View.java:21726)\n\tat android.view.ViewGroup.drawChild(ViewGroup.java:4639)\n\tat android.view.ViewGroup.dispatchDraw(ViewGroup.java:4386)\n\tat android.view.View.updateDisplayListIfDirty(View.java:20850)\n\tat android.view.View.draw(View.java:21726)\n\tat android.view.ViewGroup.drawChild(ViewGroup.java:4639)\n\tat android.view.ViewGroup.dispatchDraw(ViewGroup.java:4386)\n\tat android.view.View.draw(View.java:22002)\n\tat com.android.internal.policy.DecorView.draw(DecorView.java:1189)\n\tat android.view.View.updateDisplayListIfDirty(View.java:20859)"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 21606,
+        "tid": 21606,
+        "applicationId": "usap64",
+        "processName": "usap64",
+        "tag": "AndroidRuntime",
+        "timestamp": {
+          "seconds": 1795699511,
+          "nanos": 771000000
+        }
+      },
+      "message": "\tat android.view.ThreadedRenderer.updateViewTreeDisplayList(ThreadedRenderer.java:583)\n\tat android.view.ThreadedRenderer.updateRootDisplayList(ThreadedRenderer.java:589)\n\tat android.view.ThreadedRenderer.draw(ThreadedRenderer.java:667)\n\tat android.view.ViewRootImpl.draw(ViewRootImpl.java:4339)\n\tat android.view.ViewRootImpl.performDraw(ViewRootImpl.java:4147)\n\tat android.view.ViewRootImpl.performTraversals(ViewRootImpl.java:3407)\n\tat android.view.ViewRootImpl.doTraversal(ViewRootImpl.java:2188)\n\tat android.view.ViewRootImpl$TraversalRunnable.run(ViewRootImpl.java:8918)\n\tat android.view.Choreographer$CallbackRecord.run(Choreographer.java:1280)\n\tat android.view.Choreographer.doCallbacks(Choreographer.java:1019)\n\tat android.view.Choreographer.doFrame(Choreographer.java:911)\n\tat android.view.Choreographer$FrameDisplayEventReceiver.run(Choreographer.java:1248)\n\tat android.os.Handler.handleCallback(Handler.java:900)\n\tat android.os.Handler.dispatchMessage(Handler.java:103)\n\tat android.os.Looper.loop(Looper.java:219)\n\tat android.app.ActivityThread.main(ActivityThread.java:8676)\n\tat java.lang.reflect.Method.invoke(Native Method)\n\tat com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:513)\n\tat com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1109)"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 1013,
+        "tid": 1328,
+        "applicationId": "hiview",
+        "processName": "hiview",
+        "tag": "ScreemCommon",
+        "timestamp": {
+          "seconds": 1795699511,
+          "nanos": 772000000
+        }
+      },
+      "message": "ProcessEntry, not beta version or commercial log off"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 22923,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "QarthDisFileCreator",
+        "timestamp": {
+          "seconds": 1795699511,
+          "nanos": 779000000
+        }
+      },
+      "message": "pattern not match"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 2516,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiPermissionsUtil",
+        "timestamp": {
+          "seconds": 1795699511,
+          "nanos": 792000000
+        }
+      },
+      "message": "getUidPermission is DENIED and permissionType android.permission.ACCESS_FINE_LOCATIONuid 10202"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 2516,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiService",
+        "timestamp": {
+          "seconds": 1795699511,
+          "nanos": 792000000
+        }
+      },
+      "message": "enforceCanAccessScanResults: hiding ssid and bssidUID 10202 has no location permission"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1603,
+        "tid": 2516,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "ActivityManager",
+        "timestamp": {
+          "seconds": 1795699511,
+          "nanos": 804000000
+        }
+      },
+      "message": "shouldSetPrivilegeType action\u003dio.appmetrica.analytics.IAppMetricaService clientUid\u003d10202"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1603,
+        "tid": 2516,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "ActivityManager",
+        "timestamp": {
+          "seconds": 1795699511,
+          "nanos": 805000000
+        }
+      },
+      "message": "shouldSetPrivilegeType action\u003dio.appmetrica.analytics.IAppMetricaService clientUid\u003d10202"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1603,
+        "tid": 1694,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "ActivityManager",
+        "timestamp": {
+          "seconds": 1795699511,
+          "nanos": 805000000
+        }
+      },
+      "message": "setPrivilegeType r: ServiceRecord{cf9dffe u0 com.yandex.yamb/io.appmetrica.analytics.internal.AppMetricaService}, interfaceDescriptor : io.appmetrica.analytics.internal.IAppMetricaService, shouldSetPrivType: false"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 2493,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiPermissionsUtil",
+        "timestamp": {
+          "seconds": 1795699511,
+          "nanos": 810000000
+        }
+      },
+      "message": "getUidPermission is DENIED and permissionType android.permission.ACCESS_FINE_LOCATIONuid 10202"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 2493,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiService",
+        "timestamp": {
+          "seconds": 1795699511,
+          "nanos": 810000000
+        }
+      },
+      "message": "enforceCanAccessScanResults: hiding ssid and bssidUID 10202 has no location permission"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1013,
+        "tid": 1282,
+        "applicationId": "hiview",
+        "processName": "hiview",
+        "tag": "Parcel",
+        "timestamp": {
+          "seconds": 1795699511,
+          "nanos": 825000000
+        }
+      },
+      "message": "Reading a NULL string not supported here."
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 2136,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiPermissionsUtil",
+        "timestamp": {
+          "seconds": 1795699511,
+          "nanos": 843000000
+        }
+      },
+      "message": "getUidPermission is DENIED and permissionType android.permission.ACCESS_FINE_LOCATIONuid 10202"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 2136,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WifiService",
+        "timestamp": {
+          "seconds": 1795699511,
+          "nanos": 843000000
+        }
+      },
+      "message": "enforceCanAccessScanResults: hiding ssid and bssidUID 10202 has no location permission"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 1013,
+        "tid": 1013,
+        "applicationId": "hiview",
+        "processName": "hiview",
+        "tag": "uploadthread",
+        "timestamp": {
+          "seconds": 1795699511,
+          "nanos": 845000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:27907): avc: denied { read } for pid\u003d1013 name\u003d\"bootstrap\" dev\u003d\"dm-6\" ino\u003d16862575 scontext\u003du:r:logserver:s0 tcontext\u003du:object_r:system_bootstrap_lib_file:s0 tclass\u003ddir permissive\u003d0"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 1013,
+        "tid": 1013,
+        "applicationId": "hiview",
+        "processName": "hiview",
+        "tag": "uploadthread",
+        "timestamp": {
+          "seconds": 1795699511,
+          "nanos": 901000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:27908): avc: denied { read } for pid\u003d1013 name\u003d\"bootstrap\" dev\u003d\"dm-6\" ino\u003d16801137 scontext\u003du:r:logserver:s0 tcontext\u003du:object_r:system_bootstrap_lib_file:s0 tclass\u003ddir permissive\u003d0"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 1013,
+        "tid": 1013,
+        "applicationId": "hiview",
+        "processName": "hiview",
+        "tag": "uploadthread",
+        "timestamp": {
+          "seconds": 1795699511,
+          "nanos": 941000000
+        }
+      },
+      "message": "type\u003d1400 audit(0.0:27909): avc: denied { getattr } for pid\u003d1013 path\u003d\"/vendor/bin/0069f244-9733-4e8c-98c7-e36cb764a6b6.sec\" dev\u003d\"dm-11\" ino\u003d4992 scontext\u003du:r:logserver:s0 tcontext\u003du:object_r:vendor_ca_file:s0 tclass\u003dfile permissive\u003d0"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1603,
+        "tid": 1685,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "ZrHung.AppEyeTransparentWindow",
+        "timestamp": {
+          "seconds": 1795699512,
+          "nanos": 32000000
+        }
+      },
+      "message": "handleMessage CHECK_TRANS_WINDOW_ERROR_MSG"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 984,
+        "tid": 1016,
+        "applicationId": "hwpged",
+        "processName": "hwpged",
+        "tag": "AwareLog",
+        "timestamp": {
+          "seconds": 1795699512,
+          "nanos": 42000000
+        }
+      },
+      "message": "iawared: WorkingsetProcessCommand subCmd \u003d 357, userId\u003d10202, pid\u003d21606, com.yandex.yamb/com.yandex.messaging.activity.MessengerActivity"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 984,
+        "tid": 1016,
+        "applicationId": "hwpged",
+        "processName": "hwpged",
+        "tag": "AwareLog",
+        "timestamp": {
+          "seconds": 1795699512,
+          "nanos": 43000000
+        }
+      },
+      "message": "iawared: WorkingsetPauseCollect com.yandex.yamb/com.yandex.messaging.activity.MessengerActivity"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1769,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "HwBatteryService",
+        "timestamp": {
+          "seconds": 1795699512,
+          "nanos": 92000000
+        }
+      },
+      "message": "power_ui state\u003d 1 mQuickChargeStatus\u003d1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1769,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "HwBatteryService",
+        "timestamp": {
+          "seconds": 1795699512,
+          "nanos": 92000000
+        }
+      },
+      "message": "handleWirelessTxStatus"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1769,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "HwBatteryService",
+        "timestamp": {
+          "seconds": 1795699512,
+          "nanos": 92000000
+        }
+      },
+      "message": "switch not open, return, mWirelessTxFlag : 0"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 1603,
+        "tid": 1769,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "HwBatteryService",
+        "timestamp": {
+          "seconds": 1795699512,
+          "nanos": 92000000
+        }
+      },
+      "message": "need return. Invalid value: -1"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1603,
+        "tid": 1769,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "HwBatteryService",
+        "timestamp": {
+          "seconds": 1795699512,
+          "nanos": 92000000
+        }
+      },
+      "message": "setHwChargeTimeRemaining, time \u003d -1 String time: -1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1769,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "HwBatteryService",
+        "timestamp": {
+          "seconds": 1795699512,
+          "nanos": 95000000
+        }
+      },
+      "message": "IS_WATCH : false"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 634,
+        "tid": 634,
+        "applicationId": "android.hardware.health@2.0-service",
+        "processName": "android.hardware.health@2.0-service",
+        "tag": "libc",
+        "timestamp": {
+          "seconds": 1795699512,
+          "nanos": 101000000
+        }
+      },
+      "message": "Access denied finding property \"sys.check.usbupdate\""
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 634,
+        "tid": 634,
+        "applicationId": "android.hardware.health@2.0-service",
+        "processName": "android.hardware.health@2.0-service",
+        "tag": "libc",
+        "timestamp": {
+          "seconds": 1795699512,
+          "nanos": 101000000
+        }
+      },
+      "message": "Unable to set property \"sys.check.usbupdate\" to \"start\": connection failed; errno\u003d13 (Permission denied)"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 774,
+        "tid": 908,
+        "applicationId": "aptouch_daemon",
+        "processName": "aptouch_daemon",
+        "tag": "afehal",
+        "timestamp": {
+          "seconds": 1795699512,
+          "nanos": 401000000
+        }
+      },
+      "message": "[cts_enter_idle]Enter idle"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 774,
+        "tid": 908,
+        "applicationId": "aptouch_daemon",
+        "processName": "aptouch_daemon",
+        "tag": "aptouch_daemon",
+        "timestamp": {
+          "seconds": 1795699512,
+          "nanos": 416000000
+        }
+      },
+      "message": "status\u003d0x1"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 774,
+        "tid": 908,
+        "applicationId": "aptouch_daemon",
+        "processName": "aptouch_daemon",
+        "tag": "aptouch_daemon",
+        "timestamp": {
+          "seconds": 1795699512,
+          "nanos": 416000000
+        }
+      },
+      "message": "TsaFrame::UpdateStatusIdle[1931]idle in. 300"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1864,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "TrafficMonitor",
+        "timestamp": {
+          "seconds": 1795699512,
+          "nanos": 663000000
+        }
+      },
+      "message": "update:rxPkts:17,txPkts:26,rxBytes:7137,txBytes:16970"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1864,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "TrafficMonitor",
+        "timestamp": {
+          "seconds": 1795699512,
+          "nanos": 664000000
+        }
+      },
+      "message": "gettimer:interval\u003d2000"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 978,
+        "tid": 3957,
+        "applicationId": "thermal-daemon",
+        "processName": "thermal-daemon",
+        "tag": "Thermal-daemon:shell",
+        "timestamp": {
+          "seconds": 1795699512,
+          "nanos": 765000000
+        }
+      },
+      "message": "CalcTemp: shelltemp[2] is abnormal, use last temp \u003d 32717"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 978,
+        "tid": 3957,
+        "applicationId": "thermal-daemon",
+        "processName": "thermal-daemon",
+        "tag": "Thermal-daemon:ambient",
+        "timestamp": {
+          "seconds": 1795699512,
+          "nanos": 767000000
+        }
+      },
+      "message": "WriteFdValue: write /sys/class/hw_thermal/temp/shell_frame/temp failed. count \u003d -1, sizeof(data) \u003d 30"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 978,
+        "tid": 3957,
+        "applicationId": "thermal-daemon",
+        "processName": "thermal-daemon",
+        "tag": "Thermal-daemon:shell",
+        "timestamp": {
+          "seconds": 1795699512,
+          "nanos": 767000000
+        }
+      },
+      "message": "ShellSample: write temp to shell node failed"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1864,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "TrafficMonitor",
+        "timestamp": {
+          "seconds": 1795699513,
+          "nanos": 655000000
+        }
+      },
+      "message": "expired arrive. level:-1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1864,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "TrafficMonitor",
+        "timestamp": {
+          "seconds": 1795699513,
+          "nanos": 656000000
+        }
+      },
+      "message": "during_ms:2003,period_ms:2000"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1864,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "TrafficMonitor",
+        "timestamp": {
+          "seconds": 1795699513,
+          "nanos": 656000000
+        }
+      },
+      "message": "count:13,rx_sum:17,tx_sum:26,rxBytes:7137,during_ms:2003,rx_speed:3563.1552670993506,tx_speed:8472.291562656015,rto:0.6538461538461539"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1864,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "HuaweiWifiWatchdogStateMachine",
+        "timestamp": {
+          "seconds": 1795699513,
+          "nanos": 656000000
+        }
+      },
+      "message": "Get speed information rx_speed \u003d 3563 ,tx_speed \u003d 8472 ,isSpeedOk \u003d false ,mBestSpeedInPeriod \u003d 3563"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 594,
+        "tid": 14119,
+        "applicationId": "netd",
+        "processName": "netd",
+        "tag": "netd",
+        "timestamp": {
+          "seconds": 1795699513,
+          "nanos": 914000000
+        }
+      },
+      "message": "trafficSwapActiveStatsMap() \u003c9.42ms\u003e"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 5491,
+        "tid": 20152,
+        "applicationId": "ru.vk.store",
+        "processName": "ru.vk.store",
+        "tag": "VkpnsPushProvider:CheckServiceAlive",
+        "timestamp": {
+          "seconds": 1795699514,
+          "nanos": 290000000
+        }
+      },
+      "message": "Service PushService is active"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1864,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "TrafficMonitor",
+        "timestamp": {
+          "seconds": 1795699514,
+          "nanos": 667000000
+        }
+      },
+      "message": "update:rxPkts:0,txPkts:0,rxBytes:0,txBytes:0"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1864,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "TrafficMonitor",
+        "timestamp": {
+          "seconds": 1795699514,
+          "nanos": 667000000
+        }
+      },
+      "message": "gettimer:interval\u003d2000"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1865,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WificondControl",
+        "timestamp": {
+          "seconds": 1795699514,
+          "nanos": 711000000
+        }
+      },
+      "message": "Noise: 0, Snr: -1, Chload: 101, rssi: -49, txBitrate: 121, rxBitrate: 108, frequency: 2437, UlDelay: -1, currentTxBytes: 5867750, currentTxPackets: 46346, currentTxFailed: 0, currentRxBytes: 193357710, currentRxPackets: 136561"
+    },
+    {
+      "header": {
+        "logLevel": "VERBOSE",
+        "pid": 1603,
+        "tid": 1865,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "HwWifiServiceFactory",
+        "timestamp": {
+          "seconds": 1795699514,
+          "nanos": 714000000
+        }
+      },
+      "message": "get AllImpl object \u003d com.android.server.wifi.HwWifiServiceFactoryImpl@73e1ab"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 21495,
+        "tid": 21500,
+        "applicationId": "bms_behavior",
+        "processName": "bms_behavior",
+        "tag": "bms_behavior",
+        "timestamp": {
+          "seconds": 1795699514,
+          "nanos": 823000000
+        }
+      },
+      "message": "monitor interval count 62"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 977,
+        "tid": 987,
+        "applicationId": "storaged",
+        "processName": "storaged",
+        "tag": "storaged",
+        "timestamp": {
+          "seconds": 1795699514,
+          "nanos": 841000000
+        }
+      },
+      "message": "storaged_t::event: storage_info refreshed."
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 984,
+        "tid": 1016,
+        "applicationId": "hwpged",
+        "processName": "hwpged",
+        "tag": "AwareLog",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 43000000
+        }
+      },
+      "message": "iawared: WorkingsetProcessCommand subCmd \u003d 352, userId\u003d10202, pid\u003d21606, com.yandex.yamb/com.yandex.messaging.activity.MessengerActivity"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 984,
+        "tid": 1016,
+        "applicationId": "hwpged",
+        "processName": "hwpged",
+        "tag": "AwareLog",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 44000000
+        }
+      },
+      "message": "iawared: WorkingsetStop com.yandex.yamb/com.yandex.messaging.activity.MessengerActivity"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1865,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WificondControl",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 115000000
+        }
+      },
+      "message": "Noise: 0, Snr: -1, Chload: 101, rssi: -49, txBitrate: 121, rxBitrate: 108, frequency: 2437, UlDelay: -1, currentTxBytes: 5867750, currentTxPackets: 46346, currentTxFailed: 0, currentRxBytes: 193357710, currentRxPackets: 136561"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1603,
+        "tid": 1966,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "HuaweiWifiWatchdogStateMachine",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 119000000
+        }
+      },
+      "message": "nothing to do"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1864,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WiFi_PRO",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 119000000
+        }
+      },
+      "message": "MSG_RETURN_AP_CURRY_RSSI rssi \u003d -49"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1864,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "QosMonitor",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 120000000
+        }
+      },
+      "message": "queryRtt: rttType \u003d 3"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1966,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "HuaweiWifiWatchdogStateMachine",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 120000000
+        }
+      },
+      "message": "POta txb txg rxg:0, 26, 0. Lr \u003d0% Totpkt\u003d26"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1864,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "HwWifiProServiceProxy",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 120000000
+        }
+      },
+      "message": "ctrlHwWifiNetwork pkgName: WIFIPRO_SERVICE interfaceId: 8"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1864,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "QosMonitor",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 121000000
+        }
+      },
+      "message": "postEventFromNative: msg\u003d100,arg1\u003d4,arg2\u003d10"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1864,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "HwWifiProServiceProxy",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 121000000
+        }
+      },
+      "message": "ctrlHwWifiNetwork pkgName: WIFIPRO_SERVICE interfaceId: 8"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1864,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "QosMonitor",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 122000000
+        }
+      },
+      "message": "postEventFromNative: msg\u003d100,arg1\u003d0,arg2\u003d10"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1603,
+        "tid": 1864,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "HuaweiWifiWatchdogStateMachine",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 122000000
+        }
+      },
+      "message": "nothing to do"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1864,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "MQoS",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 123000000
+        }
+      },
+      "message": "rtt\u003d532,tcpTxPkts\u003d42760,tcpRxPkts\u003d112294"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1864,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "QosMonitor",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 123000000
+        }
+      },
+      "message": "resetRtt: rttType \u003d 3"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1864,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "HwWifiProServiceProxy",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 123000000
+        }
+      },
+      "message": "ctrlHwWifiNetwork pkgName: WIFIPRO_SERVICE interfaceId: 8"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1603,
+        "tid": 9541,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "HwConnectivityServiceEx",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 123000000
+        }
+      },
+      "message": "set 1000 wlan0 value false"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1966,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "HuaweiWifiWatchdogStateMachine",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 125000000
+        }
+      },
+      "message": "PTcp RTT:532, rtt pkt\u003d52, tcp_rx\u003d16, tcp_tx\u003d17, tcp_reTran\u003d0, rtRate\u003d0"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1966,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "HuaweiWifiWatchdogStateMachine",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 125000000
+        }
+      },
+      "message": "start computeQosLevel tcpRtt \u003d 532 ,rssi \u003d -49 ,mBestSpeedInPeriod \u003d 3563"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1966,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "HuaweiWifiWatchdogStateMachine",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 125000000
+        }
+      },
+      "message": "smoothConsecutiveQosResults, currentQosLevel \u003d 3"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 9541,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "MQoS",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 130000000
+        }
+      },
+      "message": "QOS_level:5(5),wifi-link;use signalLvl:5;RAT:4G"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 978,
+        "tid": 978,
+        "applicationId": "thermal-daemon",
+        "processName": "thermal-daemon",
+        "tag": "Thermal-daemon:hw_thermal",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 791000000
+        }
+      },
+      "message": "[pa_0] tempNew :33  tempOld :32"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 978,
+        "tid": 978,
+        "applicationId": "thermal-daemon",
+        "processName": "thermal-daemon",
+        "tag": "Thermal-daemon:hw_thermal",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 792000000
+        }
+      },
+      "message": "Report temperature: [pa_0] temp :33  reportThreshold:1"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 2136,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "ActivityManager",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 796000000
+        }
+      },
+      "message": "do not add repeated dropbox, mLastAppCrashedPid\u003d\u003d21606"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 1603,
+        "tid": 2136,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "ActivityTaskManager",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 799000000
+        }
+      },
+      "message": "  finishTopCrashedActivityLocked Force finishing activity com.yandex.yamb/com.yandex.messaging.activity.MessengerActivity"
+    },
+    {
+      "header": {
+        "logLevel": "VERBOSE",
+        "pid": 1603,
+        "tid": 2136,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "ActivityTaskManager",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 800000000
+        }
+      },
+      "message": "positionChild stackId\u003d0 to top."
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 1603,
+        "tid": 2136,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "HwActivityTaskManagerServiceEx",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 804000000
+        }
+      },
+      "message": "appSwitch from: com.yandex.yamb to: com.huawei.android.launcher"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 2136,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WindowManager",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 805000000
+        }
+      },
+      "message": "Changing focus from Window{4c9300d u0 com.yandex.yamb/com.yandex.messaging.activity.MessengerActivity} to null displayId\u003d0 Callers\u003dcom.android.server.wm.RootWindowContainer.updateFocusedWindowLocked:213 com.android.server.wm.WindowManagerService.updateFocusedWindowLocked:6537 com.android.server.wm.ActivityDisplay.setFocusedApp:1606 com.android.server.wm.ActivityTaskManagerService.setResumedActivityUncheckLocked:6647 "
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1603,
+        "tid": 1680,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "HwGameAssistantController",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 805000000
+        }
+      },
+      "message": "UPDATE: mCurFgPkg\u003dcom.huawei.android.launcher, mCurFgPid\u003d2268, mIsCurGame\u003dfalse"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 2136,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "HwDisplayContentEx",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 806000000
+        }
+      },
+      "message": "currentFocus windowstate null"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1603,
+        "tid": 2136,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "ZrHung.AppEyeFocusWindow",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 807000000
+        }
+      },
+      "message": "FocusWindowErrorScene CheckFreezeScreen"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2174,
+        "tid": 2285,
+        "applicationId": "com.huawei.systemserver",
+        "processName": "com.huawei.systemserver",
+        "tag": "Hicom_Monitor",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 807000000
+        }
+      },
+      "message": "mAppSwitchNotifierEx. uid: 10070, foreground app: com.huawei.android.launcher, foreground activity: com.huawei.android.launcher.drawer.DrawerLauncher"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2230,
+        "tid": 3378,
+        "applicationId": "com.huawei.iaware",
+        "processName": "com.huawei.iaware",
+        "tag": "ScenarioService",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 807000000
+        }
+      },
+      "message": "app focus change from: com.yandex.yamb to:com.huawei.android.launcher"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2230,
+        "tid": 3378,
+        "applicationId": "com.huawei.iaware",
+        "processName": "com.huawei.iaware",
+        "tag": "ScenarioService",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 807000000
+        }
+      },
+      "message": "add focus on app:com.huawei.android.launcher to visiblePkgs"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1963,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WiFi_PRO_WifiProStateMachine",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 809000000
+        }
+      },
+      "message": "current app com.huawei.android.launcher, has changed"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1963,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WiFi_PRO_WifiProStateMachine",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 809000000
+        }
+      },
+      "message": "not in RecommendWifi2CellState."
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2174,
+        "tid": 22007,
+        "applicationId": "com.huawei.systemserver",
+        "processName": "com.huawei.systemserver",
+        "tag": "AssistantService-11.2.1.200",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 810000000
+        }
+      },
+      "message": "registerHwActivityNotifier call fromPackage:com.yandex.yamb, toPackage:com.huawei.android.launcher"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2161,
+        "tid": 9937,
+        "applicationId": "com.huawei.nearby",
+        "processName": "com.huawei.nearby",
+        "tag": "iconnect:BluetoothApi",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 810000000
+        }
+      },
+      "message": "adapter status 12"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2161,
+        "tid": 9937,
+        "applicationId": "com.huawei.nearby",
+        "processName": "com.huawei.nearby",
+        "tag": "iconnect:NearbyDeviceDetect",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 810000000
+        }
+      },
+      "message": "isPropEnable\u003dtrue, isBluetoothEnabled\u003dtrue, isScreenOn\u003dtrue, isNotSpecialAppOnTop\u003dtrue, scanCondition\u003d0"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 2174,
+        "tid": 8007,
+        "applicationId": "com.huawei.systemserver",
+        "processName": "com.huawei.systemserver",
+        "tag": "AssistantService-11.2.1.200",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 811000000
+        }
+      },
+      "message": "handleMessage app switch fromPackage:com.yandex.yamb, toPackage:com.huawei.android.launcher"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2174,
+        "tid": 2998,
+        "applicationId": "com.huawei.systemserver",
+        "processName": "com.huawei.systemserver",
+        "tag": "Hicom_XEngineProc",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 812000000
+        }
+      },
+      "message": "handleForegroundAppChanged. Feature is not enable."
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2298,
+        "tid": 22725,
+        "applicationId": "com.huawei.hwid.core",
+        "processName": "com.huawei.hwid.core",
+        "tag": "HiAdKit.DC.PersistentMessageCenter",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 812000000
+        }
+      },
+      "message": " notifyMessage com.huawei.hwid_app_switch_from_to_intent"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1700,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "PowerManagerService",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 814000000
+        }
+      },
+      "message": "handleSandman: wakefulness: 1,startDreaming: false"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2161,
+        "tid": 9937,
+        "applicationId": "com.huawei.nearby",
+        "processName": "com.huawei.nearby",
+        "tag": "iconnect:DeviceStateMachineManager",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 815000000
+        }
+      },
+      "message": "report:NOT_SPECIAL_APP_ON_TOP device:5"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2161,
+        "tid": 9937,
+        "applicationId": "com.huawei.nearby",
+        "processName": "com.huawei.nearby",
+        "tag": "iconnect:DeviceStateMachineManager",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 815000000
+        }
+      },
+      "message": "Return exist stateMachine"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 22931,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "QarthDisFileCreator",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 819000000
+        }
+      },
+      "message": "pattern not match"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1603,
+        "tid": 2136,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "LogicalDisplay",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 820000000
+        }
+      },
+      "message": "configureDisplayLocked mTempLayerStackRect\u003dRect(0, 0 - 720, 1604) mTempDisplayRect\u003dRect(0, 0 - 720, 1604) orientation \u003d 0"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 2136,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "DisplayDevice",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 820000000
+        }
+      },
+      "message": "setProjectionLocked displayId 0 orientation(0-\u003e0) LayerStackRect(Rect(0, 0 - 720, 1604)-\u003eRect(0, 0 - 720, 1604)) DisplayRect(Rect(0, 0 - 720, 1604)-\u003eRect(0, 0 - 720, 1604))"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 2136,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "DisplayDevice",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 820000000
+        }
+      },
+      "message": "isNeedRefreshOrientaion orientation 0"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 2151,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "NetworkTimeUpdateService",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 824000000
+        }
+      },
+      "message": "Display displayState:2"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1665,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "ActivityManager",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 824000000
+        }
+      },
+      "message": "get AppResource"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1918,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "HwMediaSessionServiceEx",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 824000000
+        }
+      },
+      "message": "MediaDisplayEventReceiver onDisplayChanged: 0"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1603,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "HwMultiDisplayManager",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 825000000
+        }
+      },
+      "message": "onDisplayChanged: 0"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 21606,
+        "tid": 21606,
+        "applicationId": "usap64",
+        "processName": "usap64",
+        "tag": "Process",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 829000000
+        }
+      },
+      "message": "Sending signal. PID: 21606 SIG: 9"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1665,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "HwActivityStackSupervisorEx",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 831000000
+        }
+      },
+      "message": "handleVrDisplayChanged displayId \u003d 0"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 1603,
+        "tid": 1665,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "HwActivityStackSupervisorEx",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 831000000
+        }
+      },
+      "message": "handleVrDisplayChanged other vr mode displayId: 0"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 2151,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "NetworkTimeUpdateService",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 839000000
+        }
+      },
+      "message": "skew is :667mBasePollingIntervalMs start is :86400000"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1700,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "PowerManagerService",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 839000000
+        }
+      },
+      "message": "handleSandman: wakefulness: 1,startDreaming: false"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 2151,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "NetworkTimeUpdateService",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 839000000
+        }
+      },
+      "message": "mBasePollingIntervalMs process is :86400000"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 2151,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "AlarmManager",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 839000000
+        }
+      },
+      "message": "remove alarm:Alarm{c19a5be type 3 when 91384856 PendingIntent{3df2f2c: PendingIntentRecord{e6eadf5 android broadcastIntent}}android procName system} according to operation:3df2f2c"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2230,
+        "tid": 3462,
+        "applicationId": "com.huawei.iaware",
+        "processName": "com.huawei.iaware",
+        "tag": "AppManager",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 838000000
+        }
+      },
+      "message": "removeProcessDependency pid:21606"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2298,
+        "tid": 22725,
+        "applicationId": "com.huawei.hwid.core",
+        "processName": "com.huawei.hwid.core",
+        "tag": "HiAdKit.DC.LiteAppPageSwitchEvent",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 874000000
+        }
+      },
+      "message": " switch is off"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 2151,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "NetworkTimeUpdateService",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 888000000
+        }
+      },
+      "message": "Ignoring NTP update"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1700,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "PowerManagerService",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 894000000
+        }
+      },
+      "message": "handleSandman: wakefulness: 1,startDreaming: false"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 2282,
+        "tid": 2282,
+        "applicationId": "com.android.phone",
+        "processName": "com.android.phone",
+        "tag": "Telephony-accessory",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 900000000
+        }
+      },
+      "message": "[HwPhoneAccessoryService]:Failed to get instance of HwPhoneAccessoryService, not init yet."
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 2282,
+        "tid": 2282,
+        "applicationId": "com.android.phone",
+        "processName": "com.android.phone",
+        "tag": "Telephony-accessory",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 900000000
+        }
+      },
+      "message": "[HwPhoneAccessoryService]:Failed to get instance of HwPhoneAccessoryService, not init yet."
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 595,
+        "tid": 595,
+        "applicationId": "pid-595",
+        "processName": "pid-595",
+        "tag": "Zygote",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 903000000
+        }
+      },
+      "message": "Process 21606 exited due to signal 9 (Killed)"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 1603,
+        "tid": 1842,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "InputDispatcher",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 906000000
+        }
+      },
+      "message": "channel \u00274c9300d com.yandex.yamb/com.yandex.messaging.activity.MessengerActivity (server)\u0027 ~ Consumer closed input channel or an error occurred.  events\u003d0x9"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 1842,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "InputDispatcher",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 906000000
+        }
+      },
+      "message": "channel \u00274c9300d com.yandex.yamb/com.yandex.messaging.activity.MessengerActivity (server)\u0027 ~ Channel is unrecoverably broken and will be disposed!"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1842,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WindowManager",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 906000000
+        }
+      },
+      "message": "WINDOW DIED Window{4c9300d u0 com.yandex.yamb/com.yandex.messaging.activity.MessengerActivity}"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1842,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WindowManager",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 906000000
+        }
+      },
+      "message": "cancelAnimation"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1842,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WindowManager",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 906000000
+        }
+      },
+      "message": "mAppToken.cancelAnimation"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1842,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WindowManager",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 907000000
+        }
+      },
+      "message": "removeIfPossible: Window{4c9300d u0 com.yandex.yamb/com.yandex.messaging.activity.MessengerActivity} callers\u003dcom.android.server.wm.WindowState.removeIfPossible:2621 com.android.server.wm.InputManagerCallback.notifyInputChannelBroken:73 com.android.server.input.InputManagerService.notifyInputChannelBroken:2107 \u003cbottom of call stack\u003e \u003cbottom of call stack\u003e "
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 1603,
+        "tid": 1842,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "InputDispatcher",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 907000000
+        }
+      },
+      "message": "Attempted to unregister already unregistered input channel \u00274c9300d com.yandex.yamb/com.yandex.messaging.activity.MessengerActivity (server)\u0027"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1842,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WindowManager",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 907000000
+        }
+      },
+      "message": "Not removing Window{4c9300d u0 com.yandex.yamb/com.yandex.messaging.activity.MessengerActivity EXITING} due to exit animation "
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 5311,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "ActivityManager",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 917000000
+        }
+      },
+      "message": "Process com.yandex.yamb (pid 21606) has died: fore TOP "
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1603,
+        "tid": 5311,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "ActivityManager",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 917000000
+        }
+      },
+      "message": "cleanUpApplicationRecord app: 21606:com.yandex.yamb/u0a202, bad: false, restarting: false, allowRestart: true"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1679,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "HwPowerManagerService",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 917000000
+        }
+      },
+      "message": "appdie release wakelock, pid \u003d 21606, uid \u003d 10202"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 1603,
+        "tid": 1896,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "HwAudioServiceEx",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 917000000
+        }
+      },
+      "message": "SoundEffectState bundle get reserved is invalid"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1896,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "HwAudioServiceEx",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 918000000
+        }
+      },
+      "message": "sendAppKilledIntentForKit, isKitPackageOnPause \u003d false, isKitPackageKill \u003d false, isKitPackageOnResume \u003d false"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1690,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "libprocessgroup",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 919000000
+        }
+      },
+      "message": "Successfully killed process cgroup uid 10202 pid 21606 in 1ms"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2230,
+        "tid": 3378,
+        "applicationId": "com.huawei.iaware",
+        "processName": "com.huawei.iaware",
+        "tag": "ScenarioService",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 920000000
+        }
+      },
+      "message": "refresh visibleApp:[com.huawei.android.launcher]"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 2067,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WindowManager",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 920000000
+        }
+      },
+      "message": "WIN DEATH: Window{4c9300d u0 com.yandex.yamb/com.yandex.messaging.activity.MessengerActivity EXITING}"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 2067,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WindowManager",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 920000000
+        }
+      },
+      "message": "cancelAnimation"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 2067,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WindowManager",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 920000000
+        }
+      },
+      "message": "mAppToken.cancelAnimation"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2230,
+        "tid": 3378,
+        "applicationId": "com.huawei.iaware",
+        "processName": "com.huawei.iaware",
+        "tag": "PGServer",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 920000000
+        }
+      },
+      "message": "report state:14 event type:1 pid:-1 uid:-1 pkg:com.huawei.android.launcher to pid: 2230"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2230,
+        "tid": 3378,
+        "applicationId": "com.huawei.iaware",
+        "processName": "com.huawei.iaware",
+        "tag": "ApsAppsTypeHandler",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 920000000
+        }
+      },
+      "message": "APS: APK: ApsAppsTypeHandler.getInstance, sInstance \u003d com.huawei.android.hwaps.o@69221e6"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2230,
+        "tid": 3378,
+        "applicationId": "com.huawei.iaware",
+        "processName": "com.huawei.iaware",
+        "tag": "PF_API_JNI",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 921000000
+        }
+      },
+      "message": "ACCKIT_APS_NotifyInfo 3: com.huawei.android.launcher"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 2067,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WindowManager",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 921000000
+        }
+      },
+      "message": "removeIfPossible: Window{4c9300d u0 com.yandex.yamb/com.yandex.messaging.activity.MessengerActivity EXITING} callers\u003dcom.android.server.wm.WindowState.access$300:288 com.android.server.wm.WindowState$DeathRecipient.binderDied:3400 android.os.BinderProxy.sendDeathNotice:668 \u003cbottom of call stack\u003e \u003cbottom of call stack\u003e "
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 2067,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WindowManager",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 921000000
+        }
+      },
+      "message": "Not removing Window{4c9300d u0 com.yandex.yamb/com.yandex.messaging.activity.MessengerActivity EXITING} due to exit animation "
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2230,
+        "tid": 3462,
+        "applicationId": "com.huawei.iaware",
+        "processName": "com.huawei.iaware",
+        "tag": "PG_ash",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 921000000
+        }
+      },
+      "message": "com.huawei.android.launcher become visible"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2230,
+        "tid": 3462,
+        "applicationId": "com.huawei.iaware",
+        "processName": "com.huawei.iaware",
+        "tag": "PG_ash",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 921000000
+        }
+      },
+      "message": "com.yandex.yamb become invisible"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 679,
+        "tid": 679,
+        "applicationId": "displayservice",
+        "processName": "displayservice",
+        "tag": "ACCKIT_",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 921000000
+        }
+      },
+      "message": "pack:\"com.huawei.android.launcher\""
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 949,
+        "tid": 17457,
+        "applicationId": "AGPService",
+        "processName": "AGPService",
+        "tag": "AGPService",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 922000000
+        }
+      },
+      "message": "aps-info: focus pkgName - com.huawei.android.launcher, with 0 more apps"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 949,
+        "tid": 17457,
+        "applicationId": "AGPService",
+        "processName": "AGPService",
+        "tag": "AGPService",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 922000000
+        }
+      },
+      "message": "FrameRateManager: aps-info: new pkgName - com.huawei.android.launcher, type - 28"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 949,
+        "tid": 17457,
+        "applicationId": "AGPService",
+        "processName": "AGPService",
+        "tag": "AGPService",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 923000000
+        }
+      },
+      "message": "GpuPolicyManager: m_currentPkgName - com.huawei.android.launcher"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 447,
+        "tid": 447,
+        "applicationId": "hwservicemanager",
+        "processName": "hwservicemanager",
+        "tag": "hwservicemanager",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 924000000
+        }
+      },
+      "message": "getTransport: Cannot find entry vendor.huawei.hardware.hwsched@1.0::ISched/hwsched in either framework or device manifest."
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2230,
+        "tid": 15126,
+        "applicationId": "com.huawei.iaware",
+        "processName": "com.huawei.iaware",
+        "tag": "KStateManager",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 925000000
+        }
+      },
+      "message": "send binder call message, called pid:677, calling pid:[1603]"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 949,
+        "tid": 1416,
+        "applicationId": "AGPService",
+        "processName": "AGPService",
+        "tag": "AGPService",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 925000000
+        }
+      },
+      "message": "LcdFpsMonitor: [SendTargetFps]: could not find AISched service"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 949,
+        "tid": 1416,
+        "applicationId": "AGPService",
+        "processName": "AGPService",
+        "tag": "AGPService",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 925000000
+        }
+      },
+      "message": "LcdFpsMonitor: send lcd freq 60 to sched v0"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 1603,
+        "tid": 5311,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "ActivityManager",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 931000000
+        }
+      },
+      "message": "Scheduling restart of crashed service com.yandex.yamb/com.yandex.passport.internal.provider.communication.HostCommunicationService in 1000ms"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 5311,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WindowManager",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 932000000
+        }
+      },
+      "message": "removeWindowToken: displayid:0 binder:Token{1d3c1ac ActivityRecord{517f35f u0 com.yandex.yamb/com.yandex.messaging.activity.MessengerActivity t12339 f}} token:AppWindowToken{3340e75 token\u003dToken{1d3c1ac ActivityRecord{517f35f u0 com.yandex.yamb/com.yandex.messaging.activity.MessengerActivity t12339}}}"
+    },
+    {
+      "header": {
+        "logLevel": "VERBOSE",
+        "pid": 1603,
+        "tid": 5311,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WindowManager",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 932000000
+        }
+      },
+      "message": "commitVisibility: AppWindowToken{3340e75 token\u003dToken{1d3c1ac ActivityRecord{517f35f u0 com.yandex.yamb/com.yandex.messaging.activity.MessengerActivity t12339}}}: hidden\u003dtrue hiddenRequested\u003dtrue"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 5311,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WindowManager",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 932000000
+        }
+      },
+      "message": "Animation done in AppWindowToken{3340e75 token\u003dToken{1d3c1ac ActivityRecord{517f35f u0 com.yandex.yamb/com.yandex.messaging.activity.MessengerActivity t12339}}} isHidden:true hiddenRequested:true"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 5311,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WindowManager",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 933000000
+        }
+      },
+      "message": "Exit animation finished in Window{4c9300d u0 com.yandex.yamb/com.yandex.messaging.activity.MessengerActivity EXITING}: remove\u003dtrue"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2174,
+        "tid": 2998,
+        "applicationId": "com.huawei.systemserver",
+        "processName": "com.huawei.systemserver",
+        "tag": "Hicom_Monitor",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 933000000
+        }
+      },
+      "message": "notifyAppDied: uid \u003d 10202"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2174,
+        "tid": 2998,
+        "applicationId": "com.huawei.systemserver",
+        "processName": "com.huawei.systemserver",
+        "tag": "UctpAppMonitor",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 933000000
+        }
+      },
+      "message": "handleAppDied: pkgName is com.yandex.yamb mIsNeedToOpen is false"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 1603,
+        "tid": 5311,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WindowManager",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 933000000
+        }
+      },
+      "message": "win\u003dWindow{4c9300d u0 com.yandex.yamb/com.yandex.messaging.activity.MessengerActivity EXITING} destroySurfaces: appStopped\u003dfalse win.mWindowRemovalAllowed\u003dtrue win.mRemoveOnExit\u003dtrue"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 2174,
+        "tid": 22007,
+        "applicationId": "com.huawei.systemserver",
+        "processName": "com.huawei.systemserver",
+        "tag": "HsmCoreServiceImpl",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 933000000
+        }
+      },
+      "message": "onTransact in code is: 102"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2174,
+        "tid": 22007,
+        "applicationId": "com.huawei.systemserver",
+        "processName": "com.huawei.systemserver",
+        "tag": "MediaProcessHandler",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 933000000
+        }
+      },
+      "message": "processOp opType: 1, uid: 10202, pid: 21606"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2174,
+        "tid": 22007,
+        "applicationId": "com.huawei.systemserver",
+        "processName": "com.huawei.systemserver",
+        "tag": "MediaProcessHandler",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 933000000
+        }
+      },
+      "message": "only the process it self can do this operation: 10202, 1000, 21606, 2348"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2174,
+        "tid": 22007,
+        "applicationId": "com.huawei.systemserver",
+        "processName": "com.huawei.systemserver",
+        "tag": "MediaProcessHandler",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 933000000
+        }
+      },
+      "message": "executedCallBack opType: 1 mMediaStatusObservers.size\u003d0"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 1603,
+        "tid": 1807,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "Process",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 934000000
+        }
+      },
+      "message": "Unable to open /proc/-1/status"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 949,
+        "tid": 17457,
+        "applicationId": "AGPService",
+        "processName": "AGPService",
+        "tag": "ITouchService",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 935000000
+        }
+      },
+      "message": "itouch stylusCurrentPkgName \u003d com.yandex.yamb lastOneFramePkgName \u003d "
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 949,
+        "tid": 17457,
+        "applicationId": "AGPService",
+        "processName": "AGPService",
+        "tag": "ITouchService",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 935000000
+        }
+      },
+      "message": "itouch currentPackageName \u003d com.yandex.yamb"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 949,
+        "tid": 17457,
+        "applicationId": "AGPService",
+        "processName": "AGPService",
+        "tag": "ITouchService",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 935000000
+        }
+      },
+      "message": "itouch appType\u003d-1 appState\u003d0 gameMode\u003d2"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 949,
+        "tid": 17457,
+        "applicationId": "AGPService",
+        "processName": "AGPService",
+        "tag": "ITouchService",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 935000000
+        }
+      },
+      "message": "itouchReaderMonitor empty"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 949,
+        "tid": 17457,
+        "applicationId": "AGPService",
+        "processName": "AGPService",
+        "tag": "ITouchService",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 935000000
+        }
+      },
+      "message": "g_itouch_reader_monitor Monitor::IsReaderMonitorEnable()\u003d0"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 949,
+        "tid": 17457,
+        "applicationId": "AGPService",
+        "processName": "AGPService",
+        "tag": "ITouchService",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 935000000
+        }
+      },
+      "message": "itouch getCurrentParmID tempPkg\u003dcom.yandex.xxx"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 949,
+        "tid": 17457,
+        "applicationId": "AGPService",
+        "processName": "AGPService",
+        "tag": "ITouchService",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 935000000
+        }
+      },
+      "message": "itouch:app com.yandex.yamb is  not game app"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 949,
+        "tid": 17457,
+        "applicationId": "AGPService",
+        "processName": "AGPService",
+        "tag": "ITouchService",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 935000000
+        }
+      },
+      "message": "itouch:app com.yandex.yamb is  not in StylusPenList"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 949,
+        "tid": 17457,
+        "applicationId": "AGPService",
+        "processName": "AGPService",
+        "tag": "ITouchService",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 935000000
+        }
+      },
+      "message": "itouch:styluspen_switch is disable"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 949,
+        "tid": 17457,
+        "applicationId": "AGPService",
+        "processName": "AGPService",
+        "tag": "ITouchService",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 935000000
+        }
+      },
+      "message": "itouch:currentAppTypeName \u003d|UNKNOWN|"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 5311,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WindowManager",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 935000000
+        }
+      },
+      "message": "postWindowRemoveCleanupLocked: Window{4c9300d u0 com.yandex.yamb/com.yandex.messaging.activity.MessengerActivity}"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 5311,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WindowManager",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 935000000
+        }
+      },
+      "message": "Removing Window{4c9300d u0 com.yandex.yamb/com.yandex.messaging.activity.MessengerActivity} from AppWindowToken{3340e75 token\u003dToken{1d3c1ac ActivityRecord{517f35f u0 com.yandex.yamb/com.yandex.messaging.activity.MessengerActivity t12339}}}"
+    },
+    {
+      "header": {
+        "logLevel": "VERBOSE",
+        "pid": 1603,
+        "tid": 5311,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WindowManager",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 942000000
+        }
+      },
+      "message": "removeAppToken: AppWindowToken{3340e75 token\u003dToken{1d3c1ac ActivityRecord{517f35f u0 com.yandex.yamb/com.yandex.messaging.activity.MessengerActivity t12339}}} delayed\u003dtrue Callers\u003dcom.android.server.wm.DisplayContent.removeAppToken:1345 com.android.server.wm.ActivityRecord.removeWindowContainer:1453 com.android.server.wm.ActivityStack.removeActivityFromHistoryLocked:5612 com.android.server.wm.ActivityStack.removeHistoryRecordsForAppLocked:6046 com.android.server.wm.ActivityStack.handleAppDiedLocked:6609 com.android.server.wm.RootActivityContainer.handleAppDied:2300 com.android.server.wm.ActivityTaskManagerService$LocalService.handleAppDied:8011 com.android.server.am.ActivityManagerService.handleAppDiedLocked:3989 com.android.server.am.ActivityManagerService.appDiedLocked:4128 "
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 5311,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WindowManager",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 942000000
+        }
+      },
+      "message": "removeWindowToken: displayid:0 binder:Token{1d3c1ac ActivityRecord{517f35f u0 com.yandex.yamb/com.yandex.messaging.activity.MessengerActivity t12339 f}} token:null"
+    },
+    {
+      "header": {
+        "logLevel": "VERBOSE",
+        "pid": 1603,
+        "tid": 5311,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "ActivityTaskManager",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 948000000
+        }
+      },
+      "message": "removeChild: detaching stackId\u003d7 from displayId\u003d0"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 5311,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "ActivityTaskManager",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 951000000
+        }
+      },
+      "message": "Making visible and scheduling visibility: ActivityRecord{da4fddb u0 com.huawei.android.launcher/.drawer.DrawerLauncher t1}"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 5311,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "HwWindowManagerServiceEx",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 953000000
+        }
+      },
+      "message": "setLandAnimationInfo : false"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 2230,
+        "tid": 3378,
+        "applicationId": "com.huawei.iaware",
+        "processName": "com.huawei.iaware",
+        "tag": "ScenarioService",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 954000000
+        }
+      },
+      "message": "front pkg : com.huawei.android.launcher launcher: true"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2230,
+        "tid": 3462,
+        "applicationId": "com.huawei.iaware",
+        "processName": "com.huawei.iaware",
+        "tag": "PG_ash",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 954000000
+        }
+      },
+      "message": "front pkg : com.huawei.android.launcher"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2230,
+        "tid": 3378,
+        "applicationId": "com.huawei.iaware",
+        "processName": "com.huawei.iaware",
+        "tag": "AppsUsage",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 954000000
+        }
+      },
+      "message": "scnOff:false FgAPP:com.huawei.android.launcher BgAPP:com.yandex.yamb"
+    },
+    {
+      "header": {
+        "logLevel": "VERBOSE",
+        "pid": 1603,
+        "tid": 5311,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WindowManager",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 954000000
+        }
+      },
+      "message": "notifyAppResumed: wasStopped\u003dtrue AppWindowToken{313738d token\u003dToken{51bac24 ActivityRecord{da4fddb u0 com.huawei.android.launcher/.drawer.DrawerLauncher t1}}}"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2230,
+        "tid": 3585,
+        "applicationId": "com.huawei.iaware",
+        "processName": "com.huawei.iaware",
+        "tag": "PGServer",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 954000000
+        }
+      },
+      "message": "report state:10000 event type:2 pid:0 uid:0 pkg:com.yandex.yamb to pid: 1603"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2230,
+        "tid": 3585,
+        "applicationId": "com.huawei.iaware",
+        "processName": "com.huawei.iaware",
+        "tag": "PGServer",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 954000000
+        }
+      },
+      "message": "report state:10000 event type:2 pid:0 uid:0 pkg:com.yandex.yamb to pid: 2230"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2230,
+        "tid": 3585,
+        "applicationId": "com.huawei.iaware",
+        "processName": "com.huawei.iaware",
+        "tag": "SceneReceiver",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 955000000
+        }
+      },
+      "message": "state type: 10000 eventType:2 pid:0 uid:0 pkg:com.yandex.yamb"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2230,
+        "tid": 3585,
+        "applicationId": "com.huawei.iaware",
+        "processName": "com.huawei.iaware",
+        "tag": "PGServer",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 955000000
+        }
+      },
+      "message": "report state:10010 event type:1 pid:0 uid:0 pkg:com.huawei.android.launcher to pid: 1603"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2230,
+        "tid": 3585,
+        "applicationId": "com.huawei.iaware",
+        "processName": "com.huawei.iaware",
+        "tag": "PGServer",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 955000000
+        }
+      },
+      "message": "report state:10010 event type:1 pid:0 uid:0 pkg:com.huawei.android.launcher to pid: 2230"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2230,
+        "tid": 3585,
+        "applicationId": "com.huawei.iaware",
+        "processName": "com.huawei.iaware",
+        "tag": "ApsAppsTypeHandler",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 955000000
+        }
+      },
+      "message": "APS: APK: ApsAppsTypeHandler.getInstance, sInstance \u003d com.huawei.android.hwaps.o@69221e6"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 2516,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "HwBastetService",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 955000000
+        }
+      },
+      "message": "current len less then 0, need return!"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 2516,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "DE J DES",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 955000000
+        }
+      },
+      "message": "[effect] Pg pkg:com.huawei.android.launcher"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 2516,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "HwBastetService",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 955000000
+        }
+      },
+      "message": "current len less then 0, need return!"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2230,
+        "tid": 4758,
+        "applicationId": "com.huawei.iaware",
+        "processName": "com.huawei.iaware",
+        "tag": "PGServer",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 955000000
+        }
+      },
+      "message": "checkPkgType. calling pkg: android"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2230,
+        "tid": 3585,
+        "applicationId": "com.huawei.iaware",
+        "processName": "com.huawei.iaware",
+        "tag": "SceneReceiver",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 955000000
+        }
+      },
+      "message": "state type: 10010 eventType:1 pid:0 uid:0 pkg:com.huawei.android.launcher"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 5494,
+        "tid": 5494,
+        "applicationId": "com.huawei.intelligent",
+        "processName": "com.huawei.intelligent",
+        "tag": "HiBoard_21.0.25.395_Workspace",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 958000000
+        }
+      },
+      "message": "onWindowVisibilityChanged：0 isOverlayClosed:true"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 984,
+        "tid": 1016,
+        "applicationId": "hwpged",
+        "processName": "hwpged",
+        "tag": "AwareLog",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 960000000
+        }
+      },
+      "message": "iawared: thread(get_all_install) is not in whitelist:(m.huawei.camera,)"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 5311,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WindowManager",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 960000000
+        }
+      },
+      "message": "Checking 1 opening apps (frozen\u003dfalse timeout\u003dfalse)..."
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 5311,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WindowManager",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 960000000
+        }
+      },
+      "message": "Check opening app\u003dAppWindowToken{313738d token\u003dToken{51bac24 ActivityRecord{da4fddb u0 com.huawei.android.launcher/.drawer.DrawerLauncher t1}}}: allDrawn\u003dfalse startingDisplayed\u003dfalse startingMoved\u003dfalse isRelaunching()\u003dfalse startingWindow\u003dnull"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 2493,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WindowManager",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 967000000
+        }
+      },
+      "message": "Checking 1 opening apps (frozen\u003dfalse timeout\u003dfalse)..."
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 2493,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WindowManager",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 967000000
+        }
+      },
+      "message": "Check opening app\u003dAppWindowToken{313738d token\u003dToken{51bac24 ActivityRecord{da4fddb u0 com.huawei.android.launcher/.drawer.DrawerLauncher t1}}}: allDrawn\u003dfalse startingDisplayed\u003dfalse startingMoved\u003dfalse isRelaunching()\u003dfalse startingWindow\u003dnull"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 2516,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WindowManager",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 973000000
+        }
+      },
+      "message": "Checking 1 opening apps (frozen\u003dfalse timeout\u003dfalse)..."
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 2516,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WindowManager",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 973000000
+        }
+      },
+      "message": "Check opening app\u003dAppWindowToken{313738d token\u003dToken{51bac24 ActivityRecord{da4fddb u0 com.huawei.android.launcher/.drawer.DrawerLauncher t1}}}: allDrawn\u003dfalse startingDisplayed\u003dfalse startingMoved\u003dfalse isRelaunching()\u003dfalse startingWindow\u003dnull"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 5494,
+        "tid": 11420,
+        "applicationId": "com.huawei.intelligent",
+        "processName": "com.huawei.intelligent",
+        "tag": "mali_winsys",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 981000000
+        }
+      },
+      "message": "EGLint new_window_surface(egl_winsys_display *, void *, EGLSurface, EGLConfig, egl_winsys_surface **, EGLBoolean) returns 0x3000"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2268,
+        "tid": 2268,
+        "applicationId": "com.huawei.android.launcher",
+        "processName": "com.huawei.android.launcher",
+        "tag": "ActivityThread",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 984000000
+        }
+      },
+      "message": "Handle window ActivityRecord{357d6d5 token\u003dandroid.os.BinderProxy@481171b {com.huawei.android.launcher/com.huawei.android.launcher.drawer.DrawerLauncher}} visibility: true"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 978,
+        "tid": 3955,
+        "applicationId": "thermal-daemon",
+        "processName": "thermal-daemon",
+        "tag": "Thermal-daemon:ambient",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 986000000
+        }
+      },
+      "message": "AmbientSample: write temp 19942 to ambient node"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1603,
+        "tid": 1807,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "HwActivityManagerServiceEx",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 987000000
+        }
+      },
+      "message": "notifyAppToTop pid:2268, enable:1"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 1603,
+        "tid": 1667,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "ActivityManager",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 987000000
+        }
+      },
+      "message": "setHasOverlayUi called on unknown pid: 21606"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2268,
+        "tid": 2268,
+        "applicationId": "com.huawei.android.launcher",
+        "processName": "com.huawei.android.launcher",
+        "tag": "HwLauncher",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 989000000
+        }
+      },
+      "message": "Model loadWidgetsAfterUserUnlockIfNeeded, sLoadWidgetOnResume is false!"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 5311,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "ActivityTaskManager",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 991000000
+        }
+      },
+      "message": "Stop interception for recently back-home app when launcher resumed"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2268,
+        "tid": 2268,
+        "applicationId": "com.huawei.android.launcher",
+        "processName": "com.huawei.android.launcher",
+        "tag": "RmeSchedManager",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 991000000
+        }
+      },
+      "message": "init Rme, version is: v1.0"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 4567,
+        "tid": 5030,
+        "applicationId": "com.huawei.hiai.engineservice",
+        "processName": "com.huawei.hiai.engineservice",
+        "tag": "CAWARENESS_AppUsageManager",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 993000000
+        }
+      },
+      "message": "onEvent, packageName\u003dcom.huawei.android.launcher, activityName\u003dcom.huawei.android.launcher.drawer.DrawerLauncher"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1679,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "HwAudioServiceEx",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 993000000
+        }
+      },
+      "message": "ComponentInfo : className \u003d com.huawei.android.launcher.drawer.DrawerLauncher, flag \u003d onResume, isHomeActivity \u003d , isTop \u003d true"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 2174,
+        "tid": 2572,
+        "applicationId": "com.huawei.systemserver",
+        "processName": "com.huawei.systemserver",
+        "tag": "DollieActivityManagerAdapter",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 993000000
+        }
+      },
+      "message": "[Resumed] bg:true pid:2268 uid:10070 ComponentInfo{com.huawei.android.launcher/com.huawei.android.launcher.drawer.DrawerLauncher}"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 1603,
+        "tid": 1896,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "HwAudioServiceEx",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 994000000
+        }
+      },
+      "message": "SoundEffectState bundle get reserved is invalid"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 2174,
+        "tid": 2572,
+        "applicationId": "com.huawei.systemserver",
+        "processName": "com.huawei.systemserver",
+        "tag": "DollieAdapterService",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 994000000
+        }
+      },
+      "message": "notifyActivityState pkg:com.huawei.android.launcher/com.huawei.android.launcher.drawer.DrawerLauncher state:2 fg:true mUid:10070"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1896,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "HwAudioServiceEx",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 994000000
+        }
+      },
+      "message": "sendAppKilledIntentForKit, isKitPackageOnPause \u003d false, isKitPackageKill \u003d false, isKitPackageOnResume \u003d false"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2298,
+        "tid": 22759,
+        "applicationId": "com.huawei.hwid.core",
+        "processName": "com.huawei.hwid.core",
+        "tag": "HiAdKit.DC.RedirectionAppSwitchEvent",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 995000000
+        }
+      },
+      "message": " switch is off"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2298,
+        "tid": 22725,
+        "applicationId": "com.huawei.hwid.core",
+        "processName": "com.huawei.hwid.core",
+        "tag": "HiAdKit.DC.PageSwitchEvent",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 995000000
+        }
+      },
+      "message": " switch is off"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2298,
+        "tid": 22759,
+        "applicationId": "com.huawei.hwid.core",
+        "processName": "com.huawei.hwid.core",
+        "tag": "HiAdKit.DC.LiteAppPageSwitchEvent",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 995000000
+        }
+      },
+      "message": " switch is off"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2298,
+        "tid": 22725,
+        "applicationId": "com.huawei.hwid.core",
+        "processName": "com.huawei.hwid.core",
+        "tag": "HiAdKit.DC.PaymentPageSwitchEvent",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 995000000
+        }
+      },
+      "message": " switch is off"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2174,
+        "tid": 2285,
+        "applicationId": "com.huawei.systemserver",
+        "processName": "com.huawei.systemserver",
+        "tag": "Hicom_Monitor",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 995000000
+        }
+      },
+      "message": "mActivityNotifierEx, className \u003d com.huawei.android.launcher.drawer.DrawerLauncher, uid \u003d 10070"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 4567,
+        "tid": 5030,
+        "applicationId": "com.huawei.hiai.engineservice",
+        "processName": "com.huawei.hiai.engineservice",
+        "tag": "CAWARENESS_AbilityContext",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 997000000
+        }
+      },
+      "message": "[1795699516108] publishing {dataId\u003d100000006, mode\u003d0}"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 4567,
+        "tid": 5030,
+        "applicationId": "com.huawei.hiai.engineservice",
+        "processName": "com.huawei.hiai.engineservice",
+        "tag": "CAWARENESS_AbilityContext",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 997000000
+        }
+      },
+      "message": "[1795699516108] deliver {dataId\u003d100000006, mode\u003d0} to 5 receivers"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2174,
+        "tid": 2572,
+        "applicationId": "com.huawei.systemserver",
+        "processName": "com.huawei.systemserver",
+        "tag": "OllieMsgCenter",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 998000000
+        }
+      },
+      "message": "publishEvt\u003d2135097351"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2174,
+        "tid": 2572,
+        "applicationId": "com.huawei.systemserver",
+        "processName": "com.huawei.systemserver",
+        "tag": "NetworkQoeChr",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 998000000
+        }
+      },
+      "message": "checkForegroundApp timer start"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2174,
+        "tid": 2572,
+        "applicationId": "com.huawei.systemserver",
+        "processName": "com.huawei.systemserver",
+        "tag": "NetworkQoeChr",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 998000000
+        }
+      },
+      "message": "end qoe report"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2174,
+        "tid": 2572,
+        "applicationId": "com.huawei.systemserver",
+        "processName": "com.huawei.systemserver",
+        "tag": "OllieMsgCenter",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 998000000
+        }
+      },
+      "message": "publishEvt\u003d2130771969"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2174,
+        "tid": 2572,
+        "applicationId": "com.huawei.systemserver",
+        "processName": "com.huawei.systemserver",
+        "tag": "OllieMsgCenter",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 998000000
+        }
+      },
+      "message": "publishEvt\u003d2130771985"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2174,
+        "tid": 2572,
+        "applicationId": "com.huawei.systemserver",
+        "processName": "com.huawei.systemserver",
+        "tag": "SpeedTestNotifier",
+        "timestamp": {
+          "seconds": 1795699515,
+          "nanos": 998000000
+        }
+      },
+      "message": "Speed test app is back Activity"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2174,
+        "tid": 2572,
+        "applicationId": "com.huawei.systemserver",
+        "processName": "com.huawei.systemserver",
+        "tag": "SmartDualCardConfig",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 0
+        }
+      },
+      "message": "getAppType,pkgName\u003dcom.huawei.android.launcher,appType\u003d28"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 2515,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WindowManager",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 0
+        }
+      },
+      "message": "Checking 1 opening apps (frozen\u003dfalse timeout\u003dfalse)..."
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 2174,
+        "tid": 2572,
+        "applicationId": "com.huawei.systemserver",
+        "processName": "com.huawei.systemserver",
+        "tag": "SmartDualCardConfig",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 0
+        }
+      },
+      "message": "isAppInBlackList false,items\u003d\u003dnull"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 2515,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WindowManager",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 0
+        }
+      },
+      "message": "Check opening app\u003dAppWindowToken{313738d token\u003dToken{51bac24 ActivityRecord{da4fddb u0 com.huawei.android.launcher/.drawer.DrawerLauncher t1}}}: allDrawn\u003dfalse startingDisplayed\u003dfalse startingMoved\u003dfalse isRelaunching()\u003dfalse startingWindow\u003dnull"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2174,
+        "tid": 2572,
+        "applicationId": "com.huawei.systemserver",
+        "processName": "com.huawei.systemserver",
+        "tag": "PowerMsgAdapter",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 0
+        }
+      },
+      "message": "UID hot switch, uid:10070, pkgName:com.huawei.android.launcher"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 2174,
+        "tid": 2572,
+        "applicationId": "com.huawei.systemserver",
+        "processName": "com.huawei.systemserver",
+        "tag": "Booster_MatterAppRecommend",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 1000000
+        }
+      },
+      "message": "[isMatterPackage]invalid mMatterPackagesConfig"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2174,
+        "tid": 2572,
+        "applicationId": "com.huawei.systemserver",
+        "processName": "com.huawei.systemserver",
+        "tag": "OllieMsgCenter",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 1000000
+        }
+      },
+      "message": "publishEvt\u003d2134966274"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2174,
+        "tid": 2572,
+        "applicationId": "com.huawei.systemserver",
+        "processName": "com.huawei.systemserver",
+        "tag": "OllieMsgCenter",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 2000000
+        }
+      },
+      "message": "publishEvt\u003d2135097350"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 2515,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WindowManager",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 3000000
+        }
+      },
+      "message": "Changing focus from null to Window{b8b361 u0 com.huawei.android.launcher/com.huawei.android.launcher.drawer.DrawerLauncher} displayId\u003d0 Callers\u003dcom.android.server.wm.RootWindowContainer.updateFocusedWindowLocked:213 com.android.server.wm.WindowManagerService.updateFocusedWindowLocked:6537 com.android.server.wm.WindowManagerService.relayoutWindow:2831 com.android.server.wm.Session.relayout:197 "
+    },
+    {
+      "header": {
+        "logLevel": "VERBOSE",
+        "pid": 1603,
+        "tid": 2515,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "HwPhoneWindowManager",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 5000000
+        }
+      },
+      "message": "updateSystemUiColorLw window\u003dWindow{b8b361 u0 com.huawei.android.launcher/com.huawei.android.launcher.drawer.DrawerLauncher},EmuiStyle\u003d-1,StatusBarColor\u003d0x0,NavigationBarColor\u003d0x0, mForceNotchStatusBar\u003dfalse"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 2174,
+        "tid": 2572,
+        "applicationId": "com.huawei.systemserver",
+        "processName": "com.huawei.systemserver",
+        "tag": "DsduChr",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 5000000
+        }
+      },
+      "message": "uid\u003d10070, isTrafficFree\u003dfalse, isUsingFreeTraffic\u003dfalse"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 2515,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "HwDisplayContentEx",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 5000000
+        }
+      },
+      "message": "currentFocus windowstate not null"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1603,
+        "tid": 2515,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "ZrHung.AppEyeFocusWindow",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 5000000
+        }
+      },
+      "message": "FocusWindowErrorScene cancelCheckFreezeScreen"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 2515,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "HwDisplayContentEx",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 5000000
+        }
+      },
+      "message": "trans currentFocus windowstate not null"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1603,
+        "tid": 2515,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "ZrHung.AppEyeTransparentWindow",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 5000000
+        }
+      },
+      "message": "TransparentWindow mHungConfigStatus \u003d 0,mHungConfigEnable \u003d 1"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 2268,
+        "tid": 2614,
+        "applicationId": "com.huawei.android.launcher",
+        "processName": "com.huawei.android.launcher",
+        "tag": "mali_winsys",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 7000000
+        }
+      },
+      "message": "EGLint new_window_surface(egl_winsys_display *, void *, EGLSurface, EGLConfig, egl_winsys_surface **, EGLBoolean) returns 0x3000"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2268,
+        "tid": 2268,
+        "applicationId": "com.huawei.android.launcher",
+        "processName": "com.huawei.android.launcher",
+        "tag": "Calendar",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 9000000
+        }
+      },
+      "message": "CalendarSwitchView info: isShowEvent:false"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2268,
+        "tid": 2268,
+        "applicationId": "com.huawei.android.launcher",
+        "processName": "com.huawei.android.launcher",
+        "tag": "Calendar",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 10000000
+        }
+      },
+      "message": "CalendarSwitchView info:relayout 578 mode 1 isLand false mOldTranslatY:0"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2268,
+        "tid": 2268,
+        "applicationId": "com.huawei.android.launcher",
+        "processName": "com.huawei.android.launcher",
+        "tag": "HwLauncher",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 11000000
+        }
+      },
+      "message": "RemovableIconManager isRemovable: invalid type 4; 1"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2268,
+        "tid": 2268,
+        "applicationId": "com.huawei.android.launcher",
+        "processName": "com.huawei.android.launcher",
+        "tag": "HwLauncher",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 11000000
+        }
+      },
+      "message": "RemovableIconManager isRemovable: invalid type 4; 1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2268,
+        "tid": 2703,
+        "applicationId": "com.huawei.android.launcher",
+        "processName": "com.huawei.android.launcher",
+        "tag": "HwLauncher",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 12000000
+        }
+      },
+      "message": "LocalTaskList loadTasksInBackground:11 numTasks:15 currentUserId:0"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2268,
+        "tid": 2268,
+        "applicationId": "com.huawei.android.launcher",
+        "processName": "com.huawei.android.launcher",
+        "tag": "HwLauncher",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 12000000
+        }
+      },
+      "message": "RemovableIconManager isRemovable: invalid type 4; 1"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2268,
+        "tid": 2268,
+        "applicationId": "com.huawei.android.launcher",
+        "processName": "com.huawei.android.launcher",
+        "tag": "HwLauncher",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 12000000
+        }
+      },
+      "message": "RemovableIconManager isRemovable: invalid type 4; 1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 5494,
+        "tid": 5494,
+        "applicationId": "com.huawei.intelligent",
+        "processName": "com.huawei.intelligent",
+        "tag": "HwViewRootImpl",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 14000000
+        }
+      },
+      "message": "removeInvalidNode all the node in jank list is out of time"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2268,
+        "tid": 2268,
+        "applicationId": "com.huawei.android.launcher",
+        "processName": "com.huawei.android.launcher",
+        "tag": "HwLauncher",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 14000000
+        }
+      },
+      "message": "RemovableIconManager isRemovable: invalid type 4; 1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1668,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WindowManager",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 26000000
+        }
+      },
+      "message": "Checking 1 opening apps (frozen\u003dfalse timeout\u003dfalse)..."
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1668,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WindowManager",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 26000000
+        }
+      },
+      "message": "Check opening app\u003dAppWindowToken{313738d token\u003dToken{51bac24 ActivityRecord{da4fddb u0 com.huawei.android.launcher/.drawer.DrawerLauncher t1}}}: allDrawn\u003dfalse startingDisplayed\u003dfalse startingMoved\u003dfalse isRelaunching()\u003dfalse startingWindow\u003dnull"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2268,
+        "tid": 2268,
+        "applicationId": "com.huawei.android.launcher",
+        "processName": "com.huawei.android.launcher",
+        "tag": "chatty",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 19000000
+        }
+      },
+      "message": "uid\u003d10070(com.huawei.android.launcher) identical 5 lines"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2268,
+        "tid": 2268,
+        "applicationId": "com.huawei.android.launcher",
+        "processName": "com.huawei.android.launcher",
+        "tag": "HwLauncher",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 19000000
+        }
+      },
+      "message": "RemovableIconManager isRemovable: invalid type 4; 1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2268,
+        "tid": 2268,
+        "applicationId": "com.huawei.android.launcher",
+        "processName": "com.huawei.android.launcher",
+        "tag": "HwViewRootImpl",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 27000000
+        }
+      },
+      "message": "removeInvalidNode all the node in jank list is out of time"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2268,
+        "tid": 2268,
+        "applicationId": "com.huawei.android.launcher",
+        "processName": "com.huawei.android.launcher",
+        "tag": "HwLauncher",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 29000000
+        }
+      },
+      "message": "CalenderDynamicUpdater setHasUpdateSuccess, success: true"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2268,
+        "tid": 2268,
+        "applicationId": "com.huawei.android.launcher",
+        "processName": "com.huawei.android.launcher",
+        "tag": "HwLauncher",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 29000000
+        }
+      },
+      "message": "CalenderDynamicUpdater setHasUpdateSuccess, success: true"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2268,
+        "tid": 2268,
+        "applicationId": "com.huawei.android.launcher",
+        "processName": "com.huawei.android.launcher",
+        "tag": "Task",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 30000000
+        }
+      },
+      "message": "Task recycle id\u003d12334 windowingMode\u003d1 user\u003d0 lastActiveTime\u003d2274941"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2268,
+        "tid": 2268,
+        "applicationId": "com.huawei.android.launcher",
+        "processName": "com.huawei.android.launcher",
+        "tag": "Task",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 30000000
+        }
+      },
+      "message": "Task recycle id\u003d12335 windowingMode\u003d1 user\u003d0 lastActiveTime\u003d4758125"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1668,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WindowManager",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 31000000
+        }
+      },
+      "message": "New wallpaper target: Window{b8b361 u0 com.huawei.android.launcher/com.huawei.android.launcher.drawer.DrawerLauncher} prevTarget: null"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 2009,
+        "tid": 2336,
+        "applicationId": "com.android.systemui",
+        "processName": "com.android.systemui",
+        "tag": "ImageWallpaper",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 32000000
+        }
+      },
+      "message": "wallpaper visibility changes to: true"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2009,
+        "tid": 2336,
+        "applicationId": "com.android.systemui",
+        "processName": "com.android.systemui",
+        "tag": "ImageWallpaperRenderer",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 32000000
+        }
+      },
+      "message": "updateOffsets mXOffset 0.5 mYOffset 0.5"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1668,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WindowManager",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 34000000
+        }
+      },
+      "message": "Checking 1 opening apps (frozen\u003dfalse timeout\u003dfalse)..."
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1668,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WindowManager",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 34000000
+        }
+      },
+      "message": "Check opening app\u003dAppWindowToken{313738d token\u003dToken{51bac24 ActivityRecord{da4fddb u0 com.huawei.android.launcher/.drawer.DrawerLauncher t1}}}: allDrawn\u003dtrue startingDisplayed\u003dfalse startingMoved\u003dfalse isRelaunching()\u003dfalse startingWindow\u003dnull"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1668,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WindowManager",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 34000000
+        }
+      },
+      "message": "Checking 0 opening apps (frozen\u003dfalse timeout\u003dfalse)..."
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1668,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WindowManager",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 35000000
+        }
+      },
+      "message": "send SET_LAUNCHER_VISIBLE_IN_FINGER_BOOST visible: true,delay:0, handle:true, userId:0, callingPid: 1603"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1603,
+        "tid": 1668,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WindowManager",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 35000000
+        }
+      },
+      "message": "setActivityVisibleInFingerBoostInner fit:true record:ActivityRecord{da4fddb u0 com.huawei.android.launcher/.drawer.DrawerLauncher t1} isInWallpaperEffect:false, callingPid: 1603"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1668,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "HwWindowManagerServiceEx",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 35000000
+        }
+      },
+      "message": "closing apps count \u003d 0"
+    },
+    {
+      "header": {
+        "logLevel": "VERBOSE",
+        "pid": 1603,
+        "tid": 1668,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WindowManager",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 36000000
+        }
+      },
+      "message": "commitVisibility: AppWindowToken{313738d token\u003dToken{51bac24 ActivityRecord{da4fddb u0 com.huawei.android.launcher/.drawer.DrawerLauncher t1}}}: hidden\u003dfalse hiddenRequested\u003dfalse"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1668,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WindowManager",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 36000000
+        }
+      },
+      "message": "Animation done in AppWindowToken{313738d token\u003dToken{51bac24 ActivityRecord{da4fddb u0 com.huawei.android.launcher/.drawer.DrawerLauncher t1}}} isHidden:false hiddenRequested:false"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1603,
+        "tid": 1668,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "HwAppTransitionImpl",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 36000000
+        }
+      },
+      "message": "windowAnimations \u003d 0 dose not come from system, not to override it."
+    },
+    {
+      "header": {
+        "logLevel": "VERBOSE",
+        "pid": 1603,
+        "tid": 2520,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "ActivityTaskManager",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 43000000
+        }
+      },
+      "message": "Activity idle: Token{51bac24 ActivityRecord{da4fddb u0 com.huawei.android.launcher/.drawer.DrawerLauncher t1}}"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 1603,
+        "tid": 2154,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "AwareLog",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 44000000
+        }
+      },
+      "message": "SysLoadManager: check status do nothing"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1700,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "PowerManagerService",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 45000000
+        }
+      },
+      "message": "handleSandman: wakefulness: 1,startDreaming: false"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 2268,
+        "tid": 2699,
+        "applicationId": "com.huawei.android.launcher",
+        "processName": "com.huawei.android.launcher",
+        "tag": "TaskKeyCache",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 47000000
+        }
+      },
+      "message": "Unexpected null key or value: id\u003d12339 windowingMode\u003d1 user\u003d0 lastActiveTime\u003d4993384, null"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 2268,
+        "tid": 2268,
+        "applicationId": "com.huawei.android.launcher",
+        "processName": "com.huawei.android.launcher",
+        "tag": "BaseIconCache",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 49000000
+        }
+      },
+      "message": "Looper.myLooper():Looper (main, tid 1) {bb02398},mBgLooper:Looper (launcher-loader, tid 53) {fc1add7}"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 2268,
+        "tid": 2699,
+        "applicationId": "com.huawei.android.launcher",
+        "processName": "com.huawei.android.launcher",
+        "tag": "TaskKeyCache",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 50000000
+        }
+      },
+      "message": "Unexpected null key or value: id\u003d12334 windowingMode\u003d1 user\u003d0 lastActiveTime\u003d2274941, null"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 2268,
+        "tid": 2268,
+        "applicationId": "com.huawei.android.launcher",
+        "processName": "com.huawei.android.launcher",
+        "tag": "BaseIconCache",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 51000000
+        }
+      },
+      "message": "Looper.myLooper():Looper (main, tid 1) {bb02398},mBgLooper:Looper (launcher-loader, tid 53) {fc1add7}"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2268,
+        "tid": 2268,
+        "applicationId": "com.huawei.android.launcher",
+        "processName": "com.huawei.android.launcher",
+        "tag": "HwLauncher",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 52000000
+        }
+      },
+      "message": "TaskThumbnailView  measureHeight maybe exception:0.0 mScreenPoint:Point(720, 1604)"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 2268,
+        "tid": 2268,
+        "applicationId": "com.huawei.android.launcher",
+        "processName": "com.huawei.android.launcher",
+        "tag": "BaseIconCache",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 53000000
+        }
+      },
+      "message": "Looper.myLooper():Looper (main, tid 1) {bb02398},mBgLooper:Looper (launcher-loader, tid 53) {fc1add7}"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 2268,
+        "tid": 2268,
+        "applicationId": "com.huawei.android.launcher",
+        "processName": "com.huawei.android.launcher",
+        "tag": "BaseIconCache",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 55000000
+        }
+      },
+      "message": "Looper.myLooper():Looper (main, tid 1) {bb02398},mBgLooper:Looper (launcher-loader, tid 53) {fc1add7}"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2268,
+        "tid": 2268,
+        "applicationId": "com.huawei.android.launcher",
+        "processName": "com.huawei.android.launcher",
+        "tag": "HwLauncher",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 56000000
+        }
+      },
+      "message": "TaskThumbnailView  measureHeight maybe exception:0.0 mScreenPoint:Point(720, 1604)"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 2268,
+        "tid": 2699,
+        "applicationId": "com.huawei.android.launcher",
+        "processName": "com.huawei.android.launcher",
+        "tag": "TaskKeyCache",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 57000000
+        }
+      },
+      "message": "Unexpected null key or value: id\u003d12335 windowingMode\u003d1 user\u003d0 lastActiveTime\u003d4758125, null"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 2268,
+        "tid": 2268,
+        "applicationId": "com.huawei.android.launcher",
+        "processName": "com.huawei.android.launcher",
+        "tag": "BaseIconCache",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 57000000
+        }
+      },
+      "message": "Looper.myLooper():Looper (main, tid 1) {bb02398},mBgLooper:Looper (launcher-loader, tid 53) {fc1add7}"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 2268,
+        "tid": 2268,
+        "applicationId": "com.huawei.android.launcher",
+        "processName": "com.huawei.android.launcher",
+        "tag": "BaseIconCache",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 58000000
+        }
+      },
+      "message": "Looper.myLooper():Looper (main, tid 1) {bb02398},mBgLooper:Looper (launcher-loader, tid 53) {fc1add7}"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 5494,
+        "tid": 5494,
+        "applicationId": "com.huawei.intelligent",
+        "processName": "com.huawei.intelligent",
+        "tag": "HiBoard_21.0.25.395_LauncherOverlayService",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 62000000
+        }
+      },
+      "message": "onCreate"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 5494,
+        "tid": 5494,
+        "applicationId": "com.huawei.intelligent",
+        "processName": "com.huawei.intelligent",
+        "tag": "HiBoard_21.0.25.395_Utils",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 63000000
+        }
+      },
+      "message": "isLauncherSupportSpecificFeature: isSupport: true"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1603,
+        "tid": 2472,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "HwNetworkManagementService",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 63000000
+        }
+      },
+      "message": "code \u003d\u003d CODE_SET_CHR_REPORT_APP_LIST"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 5494,
+        "tid": 5494,
+        "applicationId": "com.huawei.intelligent",
+        "processName": "com.huawei.intelligent",
+        "tag": "HiBoard_21.0.25.395_WorkspaceManager",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 63000000
+        }
+      },
+      "message": "initServiceOnCreate mIsWindowAttached true, mIsLauncherSupportHiBoardRtl: true"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 594,
+        "tid": 14119,
+        "applicationId": "netd",
+        "processName": "netd",
+        "tag": "OemNetd",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 63000000
+        }
+      },
+      "message": "setChrAppUid(10, 10070)"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 2472,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "HwNetworkManagementService",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 64000000
+        }
+      },
+      "message": "chr appuid set succeeded"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 5494,
+        "tid": 5494,
+        "applicationId": "com.huawei.intelligent",
+        "processName": "com.huawei.intelligent",
+        "tag": "HiBoard_21.0.25.395_ScreenUiUtils",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 64000000
+        }
+      },
+      "message": "getScreenWidth screenWidth \u003d 720"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 5494,
+        "tid": 5494,
+        "applicationId": "com.huawei.intelligent",
+        "processName": "com.huawei.intelligent",
+        "tag": "HiBoard_21.0.25.395_WorkspaceManager",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 65000000
+        }
+      },
+      "message": "getScreenWidth width \u003d 720, orientation \u003d 1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 5494,
+        "tid": 5494,
+        "applicationId": "com.huawei.intelligent",
+        "processName": "com.huawei.intelligent",
+        "tag": "HiBoard_21.0.25.395_ScreenUiUtils",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 65000000
+        }
+      },
+      "message": "getScreenHeight screenHeight \u003d 1604"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 5494,
+        "tid": 5494,
+        "applicationId": "com.huawei.intelligent",
+        "processName": "com.huawei.intelligent",
+        "tag": "HiBoard_21.0.25.395_ScreenUiUtils",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 66000000
+        }
+      },
+      "message": "getScreenWidth screenWidth \u003d 720"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 5494,
+        "tid": 5494,
+        "applicationId": "com.huawei.intelligent",
+        "processName": "com.huawei.intelligent",
+        "tag": "HiBoard_21.0.25.395_WorkspaceManager",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 66000000
+        }
+      },
+      "message": "registerHiBoardSwitchObserver registered, ignore"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 5494,
+        "tid": 5494,
+        "applicationId": "com.huawei.intelligent",
+        "processName": "com.huawei.intelligent",
+        "tag": "HiBoard_21.0.25.395_LauncherOverlayService",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 66000000
+        }
+      },
+      "message": "onBind"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1603,
+        "tid": 1694,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "ActivityManager",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 68000000
+        }
+      },
+      "message": "setPrivilegeType r: ServiceRecord{87f728e u0 com.huawei.intelligent/.remoteservice.LauncherOverlayService}, interfaceDescriptor : com.huawei.intelligent.remoteservice.ILauncherOverlayService, shouldSetPrivType: false"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2230,
+        "tid": 15126,
+        "applicationId": "com.huawei.iaware",
+        "processName": "com.huawei.iaware",
+        "tag": "KStateManager",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 68000000
+        }
+      },
+      "message": "send binder call message, called pid:5494, calling pid:[1603]"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 5311,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "HwNetworkPolicy",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 68000000
+        }
+      },
+      "message": "onTransact, code \u003d 203"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2348,
+        "tid": 2598,
+        "applicationId": "com.huawei.systemmanager",
+        "processName": "com.huawei.systemmanager:service",
+        "tag": "HwNetworkPolicyManager",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 68000000
+        }
+      },
+      "message": "getHwUidPolicy uid \u003d 10070 policy \u003d 0"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1667,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WindowManager",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 68000000
+        }
+      },
+      "message": "handle SET_LAUNCHER_VISIBLE_IN_FINGER_BOOST visible:true handle:trueuserId:0, currentUserId:0"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1603,
+        "tid": 1667,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WindowManager",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 68000000
+        }
+      },
+      "message": "setLauncherVisibleInFingerBoost record\u003dActivityRecord{da4fddb u0 com.huawei.android.launcher/.drawer.DrawerLauncher t1}"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1667,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WindowManager",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 69000000
+        }
+      },
+      "message": "setLauncherVisible setAlpha to 1.0"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 2268,
+        "tid": 2268,
+        "applicationId": "com.huawei.android.launcher",
+        "processName": "com.huawei.android.launcher",
+        "tag": "DecorView",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 69000000
+        }
+      },
+      "message": "showOrHideHighlightView: hasFocus\u003dtrue; winMode\u003d1; isMrgNull\u003dtrue"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1603,
+        "tid": 1667,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "WindowManager",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 69000000
+        }
+      },
+      "message": "setLauncherVisible wallpaperScale\u003dfalse"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2268,
+        "tid": 2268,
+        "applicationId": "com.huawei.android.launcher",
+        "processName": "com.huawei.android.launcher",
+        "tag": "InputMethodManager",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 71000000
+        }
+      },
+      "message": "startInputReason \u003d 1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 2516,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "HwAudioService",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 71000000
+        }
+      },
+      "message": "now type \u003d -1,reportForegroundAppType \u003d 28systemload \u003d -1VOIP_OPTIMIZE_IN_GAMEMODEfalse"
+    },
+    {
+      "header": {
+        "logLevel": "WARN",
+        "pid": 2268,
+        "tid": 2268,
+        "applicationId": "com.huawei.android.launcher",
+        "processName": "com.huawei.android.launcher",
+        "tag": "HwRemoteInputMethodManager",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 71000000
+        }
+      },
+      "message": "isCasting false because IHwDistributedWindowManager is invalid."
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 5494,
+        "tid": 16743,
+        "applicationId": "com.huawei.intelligent",
+        "processName": "com.huawei.intelligent",
+        "tag": "HiBoard_21.0.25.395_LauncherOverlayService",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 73000000
+        }
+      },
+      "message": "windowAttached"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 5494,
+        "tid": 16743,
+        "applicationId": "com.huawei.intelligent",
+        "processName": "com.huawei.intelligent",
+        "tag": "HiBoard_21.0.25.395_WorkspaceManager",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 73000000
+        }
+      },
+      "message": "overlayStatusChanged state 1"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 5494,
+        "tid": 16743,
+        "applicationId": "com.huawei.intelligent",
+        "processName": "com.huawei.intelligent",
+        "tag": "HiBoard_21.0.25.395_WorkspaceManager",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 73000000
+        }
+      },
+      "message": "callWindowAttach handler message result: true"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 5494,
+        "tid": 5494,
+        "applicationId": "com.huawei.intelligent",
+        "processName": "com.huawei.intelligent",
+        "tag": "HiBoard_21.0.25.395_WorkspaceManager",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 73000000
+        }
+      },
+      "message": "handleMessage ATTACHWINDOW"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 5494,
+        "tid": 5494,
+        "applicationId": "com.huawei.intelligent",
+        "processName": "com.huawei.intelligent",
+        "tag": "HiBoard_21.0.25.395_WorkspaceManager",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 74000000
+        }
+      },
+      "message": "windowAttached mIsWindowAttached true"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 5494,
+        "tid": 5494,
+        "applicationId": "com.huawei.intelligent",
+        "processName": "com.huawei.intelligent",
+        "tag": "HiBoard_21.0.25.395_WorkspaceManager",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 74000000
+        }
+      },
+      "message": "mParams token: 217363617, launcher token: 217363617"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 2268,
+        "tid": 2268,
+        "applicationId": "com.huawei.android.launcher",
+        "processName": "com.huawei.android.launcher",
+        "tag": "HwLauncher",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 74000000
+        }
+      },
+      "message": "NegativeScreenClientCallBack  onServiceStateChanged overlayAttached \u003d true mServiceState \u003d 0"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 5494,
+        "tid": 5494,
+        "applicationId": "com.huawei.intelligent",
+        "processName": "com.huawei.intelligent",
+        "tag": "HiBoard_21.0.25.395_DeviceManagerUtils",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 74000000
+        }
+      },
+      "message": "isTahiti \u003d false"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 5494,
+        "tid": 5494,
+        "applicationId": "com.huawei.intelligent",
+        "processName": "com.huawei.intelligent",
+        "tag": "HiBoard_21.0.25.395_WorkspaceManager",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 74000000
+        }
+      },
+      "message": "windowAttached token is the same, no need init"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 2174,
+        "tid": 2572,
+        "applicationId": "com.huawei.systemserver",
+        "processName": "com.huawei.systemserver",
+        "tag": "DollieActivityManagerAdapter",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 77000000
+        }
+      },
+      "message": "[UidStateChanged]  uid:10202 uidState:20"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 2174,
+        "tid": 2572,
+        "applicationId": "com.huawei.systemserver",
+        "processName": "com.huawei.systemserver",
+        "tag": "DollieAdapterService",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 77000000
+        }
+      },
+      "message": "notifyActivityState pkg:com.yandex.yamb/com.yandex.messaging.activity.MessengerActivity state:20 fg:false mUid:10202"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2174,
+        "tid": 2572,
+        "applicationId": "com.huawei.systemserver",
+        "processName": "com.huawei.systemserver",
+        "tag": "HidataAppQoeP",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 78000000
+        }
+      },
+      "message": "foregroundUidRemove uid: 10202 name: com.yandex.yamb"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2174,
+        "tid": 2572,
+        "applicationId": "com.huawei.systemserver",
+        "processName": "com.huawei.systemserver",
+        "tag": "HidataAppQoeP",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 78000000
+        }
+      },
+      "message": "sendKernelAppUid, Uid \u003d 0, period \u003d 0 name \u003d null"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2174,
+        "tid": 2572,
+        "applicationId": "com.huawei.systemserver",
+        "processName": "com.huawei.systemserver",
+        "tag": "HwPacketFilterBypass",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 78000000
+        }
+      },
+      "message": "handleActivityUidStateChanged uid:10202 -1 foreground:0"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2174,
+        "tid": 2572,
+        "applicationId": "com.huawei.systemserver",
+        "processName": "com.huawei.systemserver",
+        "tag": "HwPacketFilterBypass",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 78000000
+        }
+      },
+      "message": "isAllowSendSmartCureToChr false, no exceptions occur, dropCnt:0"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 2174,
+        "tid": 2572,
+        "applicationId": "com.huawei.systemserver",
+        "processName": "com.huawei.systemserver",
+        "tag": "HwPacketFilterBypass",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 78000000
+        }
+      },
+      "message": "sendRequestToKernel DEL_UID [10202]"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2174,
+        "tid": 2572,
+        "applicationId": "com.huawei.systemserver",
+        "processName": "com.huawei.systemserver",
+        "tag": "OllieMsgCenter",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 78000000
+        }
+      },
+      "message": "publishEvt\u003d2130771969"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1603,
+        "tid": 2472,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "wifiserviceimpl",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 79000000
+        }
+      },
+      "message": "netmask \u003d16777215"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 678,
+        "tid": 910,
+        "applicationId": "audioserver",
+        "processName": "audioserver",
+        "tag": "AudioPolicyService",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 79000000
+        }
+      },
+      "message": "getUidState(10202) cacheIter-\u003esecond.first, return cacheIter-\u003esecond.second(2)"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 678,
+        "tid": 910,
+        "applicationId": "audioserver",
+        "processName": "audioserver",
+        "tag": "AudioPolicyService",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 79000000
+        }
+      },
+      "message": "getUidState(10070) cacheIter-\u003esecond.first, return cacheIter-\u003esecond.second(6)"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 594,
+        "tid": 14119,
+        "applicationId": "netd",
+        "processName": "netd",
+        "tag": "OemNetd",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 79000000
+        }
+      },
+      "message": "setNetBoosterAppUid(0, 0)"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 678,
+        "tid": 910,
+        "applicationId": "audioserver",
+        "processName": "audioserver",
+        "tag": "AudioPolicyService",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 79000000
+        }
+      },
+      "message": "getUidState(10058) cacheIter-\u003esecond.first, return cacheIter-\u003esecond.second(4)"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 5370,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "HwNetworkManagementService",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 79000000
+        }
+      },
+      "message": "setNetBoosterAppUid succeeded"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 678,
+        "tid": 910,
+        "applicationId": "audioserver",
+        "processName": "audioserver",
+        "tag": "AudioPolicyService",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 79000000
+        }
+      },
+      "message": "getUidState(10030) cacheIter-\u003esecond.first, return cacheIter-\u003esecond.second(6)"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 678,
+        "tid": 910,
+        "applicationId": "audioserver",
+        "processName": "audioserver",
+        "tag": "AudioPolicyService",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 79000000
+        }
+      },
+      "message": "getUidState(10115) cacheIter-\u003esecond.first, return cacheIter-\u003esecond.second(20)"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2174,
+        "tid": 2572,
+        "applicationId": "com.huawei.systemserver",
+        "processName": "com.huawei.systemserver",
+        "tag": "SmartDualCardConfig",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 82000000
+        }
+      },
+      "message": "getAppType,pkgName\u003dcom.yandex.yamb,appType\u003d-1"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 2174,
+        "tid": 2572,
+        "applicationId": "com.huawei.systemserver",
+        "processName": "com.huawei.systemserver",
+        "tag": "SmartDualCardConfig",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 82000000
+        }
+      },
+      "message": "isAppInBlackList false,items\u003d\u003dnull"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 2174,
+        "tid": 2572,
+        "applicationId": "com.huawei.systemserver",
+        "processName": "com.huawei.systemserver",
+        "tag": "OllieMsgCenter",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 82000000
+        }
+      },
+      "message": "publishEvt\u003d2134966274"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1603,
+        "tid": 5311,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "HwConnectivityManagerImpl",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 82000000
+        }
+      },
+      "message": "startappqoednscollection action \u003d1timer \u003d1000"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1700,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "PowerManagerService",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 83000000
+        }
+      },
+      "message": "handleSandman: wakefulness: 1,startDreaming: false"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 2174,
+        "tid": 2573,
+        "applicationId": "com.huawei.systemserver",
+        "processName": "com.huawei.systemserver",
+        "tag": "OllieTelephony",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 89000000
+        }
+      },
+      "message": "sendFullData err:-2"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 1700,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "PowerManagerService",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 90000000
+        }
+      },
+      "message": "handleSandman: wakefulness: 1,startDreaming: false"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1603,
+        "tid": 5311,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "HwConnectivityServiceEx",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 105000000
+        }
+      },
+      "message": "set 10155 wlan0 value true"
+    },
+    {
+      "header": {
+        "logLevel": "INFO",
+        "pid": 1603,
+        "tid": 5311,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "ConnectivityService",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 105000000
+        }
+      },
+      "message": "B uid 10155"
+    },
+    {
+      "header": {
+        "logLevel": "ERROR",
+        "pid": 2268,
+        "tid": 2459,
+        "applicationId": "com.huawei.android.launcher",
+        "processName": "com.huawei.android.launcher",
+        "tag": "SharedPreferencesImpl",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 108000000
+        }
+      },
+      "message": "Couldn\u0027t create directory for SharedPreferences file /data/user/0/com.huawei.calendar/shared_prefs/com.android.calendar_preferences.xml"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1603,
+        "tid": 5311,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "ActivityManager",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 112000000
+        }
+      },
+      "message": "shouldSetPrivilegeType action\u003dio.appmetrica.analytics.IAppMetricaService clientUid\u003d10202"
+    },
+    {
+      "header": {
+        "logLevel": "DEBUG",
+        "pid": 1603,
+        "tid": 5311,
+        "applicationId": "system_server",
+        "processName": "system_server",
+        "tag": "ActivityManager",
+        "timestamp": {
+          "seconds": 1795699516,
+          "nanos": 112000000
+        }
+      },
+      "message": "shouldSetPrivilegeType action\u003dio.appmetrica.analytics.IAppMetricaService clientUid\u003d10202"
+    },
